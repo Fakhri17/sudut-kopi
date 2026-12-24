@@ -3,7 +3,6 @@ import type { Kota } from '../types'
 export const cities: Kota[] = [
   {
     provinsi: 'jawa-timur',
-    namaProvinsi: 'Jawa Timur',
     slug: 'surabaya',
     nama: 'Surabaya',
     osm: { nama: 'Surabaya', adminLevel: 5, adminLevelKecamatan: 6 },

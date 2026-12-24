@@ -19,7 +19,6 @@ export interface Area {
 
 export interface Kota {
   provinsi: string
-  namaProvinsi: string
   slug: string
   nama: string
   osm: {
