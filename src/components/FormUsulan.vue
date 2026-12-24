@@ -202,9 +202,9 @@ dialog,
 }
 
 dialog {
-  bottom: 88px;
+  bottom: 140px;
   width: min(100% - 40px, 400px);
-  max-height: calc(100dvh - 108px);
+  max-height: calc(100dvh - 160px);
   padding: 20px 24px 24px;
   overflow: auto;
   overscroll-behavior: contain;
@@ -242,7 +242,8 @@ dialog[open] {
   --kartu: var(--kopi);
   --tinta: var(--susu);
 
-  bottom: 20px;
+  /* Watermark Netlify memakai 64px terbawah di pojok ini. */
+  bottom: 72px;
   gap: 8px;
   min-height: 56px;
   border: 2px solid var(--susu);

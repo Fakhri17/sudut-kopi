@@ -90,7 +90,7 @@ main {
 /* Memberi tempat untuk tombol "Tambah tempat" yang mengambang di kanan bawah. */
 @media (max-width: 860px) {
   .kaki {
-    padding-bottom: 92px;
+    padding-bottom: 144px;
   }
 }
 
