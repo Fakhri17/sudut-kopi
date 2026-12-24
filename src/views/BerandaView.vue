@@ -162,7 +162,7 @@ function resetFilter() {
 .pembuka h1 {
   max-width: calc(100% - 116px);
   font-size: clamp(2.25rem, 7vw, 4rem);
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
   line-height: 1.05;
 }
 
@@ -240,14 +240,14 @@ function resetFilter() {
 .tab span {
   margin-left: 2px;
   font-size: 0.8rem;
-  font-weight: 500;
+  font-weight: 400;
   font-variant-numeric: tabular-nums;
 }
 
 .tab button[aria-pressed='true'] {
   border-color: var(--teks);
   color: var(--teks);
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .saringan {

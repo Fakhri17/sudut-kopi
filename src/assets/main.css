@@ -15,6 +15,9 @@
   --sudut: 10px 10px 10px 2px;
   --sudut-kartu: 24px 24px 24px 3px;
   --tepi: max(20px, calc(50% - 540px));
+
+  --font-utama: 'Poppins', system-ui, sans-serif;
+  --font-judul: 'Bitter', Georgia, serif;
 }
 
 *,
@@ -27,16 +30,17 @@
 body {
   background: var(--latar);
   color: var(--teks);
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-utama);
   line-height: 1.6;
 }
 
 h1,
 h2,
 h3 {
-  font-weight: 800;
+  font-family: var(--font-judul);
+  font-weight: 700;
   line-height: 1.2;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 

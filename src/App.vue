@@ -50,8 +50,9 @@ main,
   gap: 10px;
   min-height: 44px;
   font-size: 1.1rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  font-family: var(--font-judul);
+  font-weight: 700;
+  letter-spacing: -0.01em;
   text-decoration: none;
 }
 

@@ -87,7 +87,7 @@ h2 {
   background: var(--tinta);
   color: var(--kartu);
   font-size: 0.75rem;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.4;
 }
 
