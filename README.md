@@ -68,7 +68,18 @@ Kolom form ada di `src/components/FormUsulan.vue` dan `public/__forms.html`. Nam
 
 ## Deploy
 
-Jalankan `npm run build`, lalu deploy folder `dist`. File `public/_redirects` sudah mengatur routing untuk Netlify.
+Hubungkan repo ini ke Netlify lewat **Add new project > Import an existing project**. Perintah build, folder hasil, versi Node, dan header sudah diatur di `netlify.toml`, jadi pengaturannya tidak perlu diisi. Setiap push ke `main` akan dites, dibuild, lalu dideploy. Kalau ada tes yang gagal, web yang lama tetap tampil.
+
+Alamat asing dibalas halaman 404. Pengalihan alamat lama diatur di `public/_redirects`.
+
+### SEO
+
+- Judul, deskripsi, dan teks pratinjau link ada di `index.html`. Gambar pratinjaunya `public/og.png` (1200 x 630).
+- Canonical, `robots.txt`, `sitemap.xml`, dan data terstruktur dibuat oleh `seo.ts` saat build. Alamatnya diambil dari domain utama di Netlify, jadi deploy ulang setelah mengganti domain. Di komputer lokal, bagian ini dilewati karena alamatnya belum ada.
+- `seo.ts` juga menaruh semua tempat langsung di HTML (bagian "Semua tempat ngopi" di atas footer), lengkap dengan data terstruktur [schema.org](https://schema.org/CafeOrCoffeeShop) berisi nama, alamat, dan koordinat. Isinya ikut berubah setiap kali data diubah dan dibuild ulang.
+- Setelah web online, daftarkan `sitemap.xml` di [Google Search Console](https://search.google.com/search-console).
+
+### Form usulan
 
 Supaya form usulan berfungsi, buka menu **Forms** di Netlify, pilih **Enable form detection**, lalu deploy ulang. Form tidak bisa mengirim di komputer lokal.
 

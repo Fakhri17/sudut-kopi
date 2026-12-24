@@ -139,6 +139,54 @@ select {
   border-color: var(--teks);
 }
 
+/* Mencegah daftar statis di bawahnya tampil sekejap sebelum Vue siap. */
+#app {
+  min-height: 100svh;
+}
+
+.semua-tempat {
+  padding: 20px var(--tepi);
+  border-top: 1px solid var(--garis);
+}
+
+.semua-tempat summary {
+  min-height: 44px;
+  align-content: center;
+  cursor: pointer;
+}
+
+.semua-tempat summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.semua-tempat h2 {
+  display: inline;
+  font-size: 1.1rem;
+}
+
+.semua-tempat h3 {
+  margin: 28px 0 8px;
+}
+
+.semua-tempat ul {
+  columns: 260px;
+  column-gap: 32px;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.semua-tempat li {
+  padding-block: 4px;
+  break-inside: avoid;
+}
+
+.semua-tempat strong {
+  display: block;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

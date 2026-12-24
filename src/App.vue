@@ -14,14 +14,17 @@
     </RouterView>
   </main>
 
-  <footer class="kaki">
-    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">
-      Data © OpenStreetMap contributors (ODbL)
-    </a>
-    <a href="https://surabaya-cafe-api.vercel.app/" target="_blank" rel="noopener">
-      Daftar kafe Surabaya: Surabaya Cafe API
-    </a>
-  </footer>
+  <!-- Di akhir body, supaya footer tetap di bawah daftar statis dari seo.ts. -->
+  <Teleport to="body">
+    <footer class="kaki">
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">
+        Data © OpenStreetMap contributors (ODbL)
+      </a>
+      <a href="https://surabaya-cafe-api.vercel.app/" target="_blank" rel="noopener">
+        Daftar kafe Surabaya: Surabaya Cafe API
+      </a>
+    </footer>
+  </Teleport>
 </template>
 
 <style scoped>
