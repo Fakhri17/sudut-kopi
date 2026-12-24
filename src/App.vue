@@ -1,34 +1,9 @@
-<script setup lang="ts">
-import { ref } from 'vue'
-
-const root = document.documentElement
-const gelap = ref(
-  root.dataset.tema
-    ? root.dataset.tema === 'gelap'
-    : matchMedia('(prefers-color-scheme: dark)').matches,
-)
-
-function gantiTema() {
-  gelap.value = !gelap.value
-  const tema = gelap.value ? 'gelap' : 'terang'
-  root.dataset.tema = tema
-  try {
-    localStorage.setItem('tema', tema)
-  } catch {
-    // Penyimpanan bisa diblokir browser; tema tetap berganti untuk sesi ini.
-  }
-}
-</script>
-
 <template>
   <header class="kepala">
     <RouterLink to="/" class="merek">
       <span class="logo" aria-hidden="true"></span>
       Sudut Kopi
     </RouterLink>
-    <button type="button" class="tema" @click="gantiTema">
-      {{ gelap ? 'Mode terang' : 'Mode gelap' }}
-    </button>
   </header>
 
   <main>
@@ -53,17 +28,17 @@ function gantiTema() {
 .kepala,
 main,
 .kaki {
-  width: 100%;
-  max-width: 1120px;
-  margin-inline: auto;
-  padding-inline: 20px;
+  padding-inline: var(--tepi);
 }
 
 .kepala {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   padding-block: 16px;
+  background: var(--kopi);
+  color: var(--susu);
+}
+
+.kepala :focus-visible {
+  outline-color: var(--susu);
 }
 
 .merek {
@@ -83,35 +58,20 @@ main,
   width: 32px;
   height: 32px;
   border-radius: 10px 10px 10px 0;
-  background: var(--kopi);
+  background: var(--susu);
 }
 
 .logo::before {
   content: '';
   width: 17px;
   height: 17px;
-  border: 3.5px solid var(--latar);
+  border: 3.5px solid var(--kopi);
   border-radius: 50%;
-}
-
-.tema {
-  min-height: 44px;
-  padding: 0 16px;
-  border: 1px solid var(--garis);
-  border-radius: var(--sudut-kecil);
-  background: var(--permukaan);
-  font-size: 0.875rem;
-  font-weight: 600;
-  transition: border-color 0.2s;
-}
-
-.tema:hover {
-  border-color: var(--aksen);
 }
 
 main {
   min-height: calc(100svh - 160px);
-  padding-block: 24px 64px;
+  padding-bottom: 64px;
 }
 
 .kaki {

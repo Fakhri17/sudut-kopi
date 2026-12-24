@@ -42,7 +42,7 @@ test('menentukan kecamatan, termasuk untuk way yang memakai center', () => {
   )
 })
 
-test('membuang kafe luar kota dan duplikat berdekatan, bukan cabang yang jauh', () => {
+test('menandai kafe luar kota dan membuang duplikat berdekatan, bukan cabang yang jauh', () => {
   const { kafe, luarKota, duplikat } = olahKafe(
     dariOverpass([
       node(1, 'Kopi', 112.5),
@@ -54,8 +54,12 @@ test('membuang kafe luar kota dan duplikat berdekatan, bukan cabang yang jauh', 
     [],
   )
   assert.deepEqual(
-    kafe.map(({ id }) => id),
-    ['node/1', 'node/3'],
+    kafe.map(({ id, kecamatan }) => [id, kecamatan]),
+    [
+      ['node/4', 'Luar Surabaya'],
+      ['node/1', 'Barat'],
+      ['node/3', 'Barat'],
+    ],
   )
   assert.equal(luarKota, 1)
   assert.equal(duplikat, 1)
@@ -84,7 +88,31 @@ test('menyusun alamat dari addr:*', () => {
   assert.equal(susunAlamat({ 'addr:city': 'Surabaya' }), '')
 })
 
-test('menyaring dan mengubah data dari API', () => {
+test('memakai kecamatan dari alamat kalau link API mengarah ke tempat lain', () => {
+  const [kandidat] = dariApi([
+    {
+      id: 1,
+      name: 'Warkop Pojok',
+      category: 'Cafe',
+      address: 'Warkop Pojok, Jalan Besar, RW 10, Timur, Surabaya, Jawa Timur, 60175, Indonesia',
+      price_range: '',
+      opening_hours: '',
+      latitude: -7.5,
+      longitude: 112.5,
+      verified: true,
+      gmaps_status: 'Temporarily closed',
+      gmaps_url: 'https://www.google.com/maps/place/Kopi+Kenangan/data=x',
+    },
+  ])
+  const [kafe] = olahKafe([kandidat], batas, []).kafe
+  assert.equal(kafe.kecamatan, 'Timur')
+  assert.equal(kafe.alamat, 'Jalan Besar')
+  assert.equal(kafe.gmaps, '')
+  assert.equal(kafe.jam, '')
+  assert.equal('kecamatanAlamat' in kafe, false)
+})
+
+test('mengubah data dari API tanpa membuang yang bukan kafe', () => {
   const item = (id, name, category, ubah) => ({
     id,
     name,
@@ -110,15 +138,21 @@ test('menyaring dan mengubah data dari API', () => {
     item(3, 'Mie Mapan', 'Mi'),
     item(4, 'Jaya Coffee', 'Grosir Kopi'),
     item(5, 'Libur', 'Kafe', { gmaps_status: 'Temporarily closed' }),
+    item(8, 'Bubar', 'Kafe', { gmaps_status: 'Permanently closed' }),
   ])
   assert.deepEqual(
     hasil.map(({ id, alamat, kategori, jam, harga }) => [id, alamat, kategori, jam, harga]),
     [
       ['api/1', '', 'Kedai Kopi', 'Tutup pukul 22.00', 'Rp 25–50 rb'],
       ['api/2', '', 'Restoran', 'Tutup pukul 22.00', 'Rp 25–50 rb'],
+      ['api/6', '', 'Kafe', 'Tutup pukul 22.00', 'Rp 25–50 rb'],
       ['api/7', 'Jl. Dumar Industri', 'Kafe', '', ''],
+      ['api/3', '', 'Mi', 'Tutup pukul 22.00', 'Rp 25–50 rb'],
+      ['api/4', '', 'Grosir Kopi', 'Tutup pukul 22.00', 'Rp 25–50 rb'],
+      ['api/5', '', 'Kafe', 'Tutup sementara', 'Rp 25–50 rb'],
     ],
   )
+  assert.equal(hasil.find(({ id }) => id === 'api/6').gmaps, '')
 })
 
 test('membersihkan alamat dari API', () => {

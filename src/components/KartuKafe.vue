@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import GambarKafe from '@/components/GambarKafe.vue'
+import { jenisTempat } from '@/data/jenis'
 import type { Kafe } from '@/types'
 
-const props = defineProps<{ kafe: Kafe; namaKota: string; area?: string }>()
+const props = defineProps<{ kafe: Kafe; namaKota: string }>()
 
 const tautan = computed(() => {
   const { nama, alamat, kecamatan, gmaps } = props.kafe
@@ -10,178 +12,107 @@ const tautan = computed(() => {
   const kueri = [nama, lokasi, props.namaKota].join(' ')
   return gmaps || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(kueri)}`
 })
-
-const rute = computed(
-  () => `https://www.google.com/maps/dir/?api=1&destination=${props.kafe.lat},${props.kafe.lng}`,
-)
 </script>
 
 <template>
   <article class="kartu">
-    <header>
+    <div class="judul">
       <h2>{{ kafe.nama }}</h2>
-      <span v-if="area" class="lencana">{{ area }}</span>
-    </header>
-
-    <p v-if="kafe.alamat" class="baris alamat">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z" />
-        <circle cx="12" cy="9.5" r="2.5" />
-      </svg>
-      {{ kafe.alamat }}
-    </p>
-    <p v-if="kafe.jam" class="baris">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="12" r="9" />
-        <path d="M12 7v5l3 2" />
-      </svg>
-      {{ kafe.jam }}
-    </p>
-
-    <div v-if="kafe.harga || kafe.kategori" class="rincian">
-      <div v-if="kafe.harga">
-        <p class="label">Harga</p>
-        <p>{{ kafe.harga }}</p>
-      </div>
-      <span v-if="kafe.kategori" class="kategori">{{ kafe.kategori }}</span>
+      <p v-if="kafe.kategori" class="kategori">{{ kafe.kategori }}</p>
     </div>
+    <p v-if="kafe.alamat" class="alamat">{{ kafe.alamat }}</p>
 
-    <div class="aksi">
-      <a
-        class="tombol maps"
-        :href="tautan"
-        target="_blank"
-        rel="noopener"
-        :aria-label="`Buka di Gmaps: ${kafe.nama}`"
-      >
-        Buka di Gmaps
-      </a>
-      <a
-        class="tombol rute"
-        :href="rute"
-        target="_blank"
-        rel="noopener"
-        :aria-label="`Rute ke ${kafe.nama}`"
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9" /></svg>
-        Rute
-      </a>
-    </div>
+    <a
+      class="tombol maps"
+      :href="tautan"
+      target="_blank"
+      rel="noopener"
+      :aria-label="`Buka di Gmaps: ${kafe.nama}`"
+    >
+      Buka di Gmaps
+    </a>
+    <GambarKafe class="gambar" :jenis="jenisTempat(kafe.kategori)" />
   </article>
 </template>
 
 <style scoped>
 .kartu {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  align-items: flex-start;
   height: 100%;
-  padding: 20px;
-  border: 1.5px solid var(--teks);
-  border-radius: var(--sudut);
-  background: var(--permukaan);
+  min-height: 232px;
+  padding: 22px;
+  overflow: hidden;
+  /* Menjaga tepi kartu tetap utuh saat gambar krem terpotong di pojok. */
+  border: 2px solid var(--kartu);
+  border-radius: var(--sudut-kartu);
+  background: var(--kartu);
+  color: var(--tinta);
+  font-size: 0.9rem;
+  line-height: 1.5;
   overflow-wrap: anywhere;
-  transition: transform 0.2s;
 }
 
-.kartu:hover {
-  transform: translateY(-3px);
-}
-
-header {
+.judul {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
+  width: 100%;
+  margin-bottom: 8px;
 }
 
 h2 {
-  font-size: 1.25rem;
-}
-
-.lencana {
-  flex: none;
-  padding: 3px 10px;
-  border-radius: 99px;
-  background: var(--teks);
-  color: var(--permukaan);
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-svg {
-  flex: none;
-  width: 16px;
-  height: 16px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.baris {
-  display: flex;
-  gap: 8px;
-  color: var(--teks-redup);
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-
-.baris svg {
-  margin-top: 3px;
-}
-
-.rincian {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 12px;
-  padding-top: 12px;
-  border-top: 1.5px dashed var(--garis);
-}
-
-.label {
-  color: var(--teks-redup);
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  min-width: 0;
+  font-size: 1.3rem;
 }
 
 .kategori {
-  padding: 4px 12px;
-  border: 1px solid var(--aksen);
-  border-radius: 99px;
-  color: var(--aksen);
-  font-size: 0.8rem;
-  font-weight: 700;
+  flex: none;
+  max-width: 45%;
+  padding: 4px 10px;
+  border-radius: 8px 8px 8px 2px;
+  background: var(--tinta);
+  color: var(--kartu);
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1.4;
 }
 
-.aksi {
-  display: flex;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 6px;
-}
-
-.aksi .tombol {
-  gap: 6px;
-  padding: 0 16px;
-  font-size: 0.9rem;
+/* Jarak ini menyisakan tempat untuk gambar di pojok, sepanjang apa pun alamatnya. */
+.alamat {
+  margin-bottom: 64px;
 }
 
 .maps {
-  flex: 1;
-  background: var(--teks);
-  color: var(--permukaan);
+  margin-top: auto;
+  padding-inline: 16px;
+  background: var(--tinta);
+  color: var(--kartu);
 }
 
-.rute {
-  border: 1.5px solid var(--garis);
-  background: transparent;
-  color: var(--teks);
+.maps:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.maps:focus-visible {
+  outline-color: var(--tinta);
+}
+
+.gambar {
+  position: absolute;
+  right: -22px;
+  bottom: -26px;
+  width: 128px;
+  height: 128px;
+  transform: rotate(var(--putar));
+  transition: transform 0.4s ease-out;
+}
+
+.kartu:hover .gambar {
+  transform: rotate(calc(var(--putar) + 20deg));
 }
 </style>

@@ -91,6 +91,19 @@
     "verified": true
   },
   {
+    "id": "api/1421781544",
+    "nama": "A Cafe",
+    "kecamatan": "Tegalsari",
+    "lat": -7.2678389,
+    "lng": 112.7116565,
+    "alamat": "Jalan Jenderal Basuki Rachmat No. 8-13",
+    "kategori": "Restaurant",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/759949487",
     "nama": "A Coffee",
     "kecamatan": "Gayungan",
@@ -101,6 +114,19 @@
     "jam": "Tutup pukul 21.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/A+Coffee/data=!4m7!3m6!1s0x2dd7fbc1836856af:0xf8a5c54db2f45440!8m2!3d-7.3127209!4d112.7240649!16s%2Fg%2F11j2j7pc8c!19sChIJr1Zog8H71y0RQFT0sk3Fpfg",
+    "verified": true
+  },
+  {
+    "id": "api/1898960185",
+    "nama": "Aan Ping Lao",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2790912,
+    "lng": 112.6961887,
+    "alamat": "Jl. Raya Darmo Baru Barat No.85A",
+    "kategori": "Mi",
+    "jam": "",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Aan+Ping+Lao/data=!4m7!3m6!1s0x51044b70a4ef675:0x3f94fb4b65dd6471!8m2!3d-7.2790912!4d112.6961887!16s%2Fg%2F11b7frkgg6!19sChIJdfZOCrdEEAURcWTdZUv7lD8",
     "verified": true
   },
   {
@@ -247,6 +273,19 @@
     "verified": true
   },
   {
+    "id": "api/1750408905",
+    "nama": "Alfie's Pizzeria",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2813615,
+    "lng": 112.696223,
+    "alamat": "Dekat Jalan Raya Darmo Permai I, Dukuh Pakis, Surabaya",
+    "kategori": "Italia",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Alfie%27s+Pizzeria/data=!4m7!3m6!1s0x2dd7fd8c92620f69:0x81be6c5baf70d462!8m2!3d-7.2813615!4d112.696223!16s%2Fg%2F11rkcwj_kb!19sChIJaQ9ikoz91y0RYtRwr1tsvoE",
+    "verified": true
+  },
+  {
     "id": "api/1615321698",
     "nama": "Alofa coffee and Roastery",
     "kecamatan": "Lakarsantri",
@@ -312,6 +351,32 @@
     "verified": true
   },
   {
+    "id": "api/284608770",
+    "nama": "Aneka Hidangan Nikmat Rasa",
+    "kecamatan": "Wonocolo",
+    "lat": -7.3216069,
+    "lng": 112.7453881,
+    "alamat": "Dekat Jalan Raya Jemursari, Wonocolo, Surabaya",
+    "kategori": "Indonesia",
+    "jam": "Tutup pukul 20.30",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Aneka+Hidangan+Nikmat+Rasa/data=!4m7!3m6!1s0x2dd7fb04426e2391:0x48200e7e67e98715!8m2!3d-7.3216069!4d112.7453881!16s%2Fg%2F11zxsjb6l!19sChIJkSNuQgT71y0RFYfpZ34OIEg",
+    "verified": true
+  },
+  {
+    "id": "api/608848845",
+    "nama": "Angkringan & Cafe Basecamp 17",
+    "kecamatan": "Sukolilo",
+    "lat": -7.2999956,
+    "lng": 112.7667953,
+    "alamat": "Jalan Nginden Semolo No. 45",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/129978480",
     "nama": "Angkringan Batas Kota cab.3",
     "kecamatan": "Karang Pilang",
@@ -325,6 +390,19 @@
     "verified": true
   },
   {
+    "id": "api/1720758449",
+    "nama": "Angkringan Warekono karangpilang, Surabaya",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.346283,
+    "lng": 112.6849573,
+    "alamat": "Dekat Jalan RT 01 RW 03 Megare, Karang Pilang, Surabaya",
+    "kategori": "Makanan Kecil",
+    "jam": "Tutup pukul 21.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Angkringan+Warekono+karangpilang,+Surabaya/data=!4m7!3m6!1s0x2dd7fd1518a4aab5:0x2c7ab1817ab104db!8m2!3d-7.346283!4d112.6849573!16s%2Fg%2F11l5fk48z8!19sChIJtaqkGBX91y0R2wSxeoGxeiw",
+    "verified": true
+  },
+  {
     "id": "api/1924768885",
     "nama": "Angkringane Dila",
     "kecamatan": "Krembangan",
@@ -335,6 +413,19 @@
     "jam": "Tutup pukul 04.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Angkringane+Dila/data=!4m7!3m6!1s0x2dd7f9bdb4b4c6cd:0x5bda81f52f68e660!8m2!3d-7.2360269!4d112.728939!16s%2Fg%2F11g0791134!19sChIJzca0tL351y0RYOZoL_WB2ls",
+    "verified": true
+  },
+  {
+    "id": "api/849696179",
+    "nama": "Angus House",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2863121,
+    "lng": 112.6982269,
+    "alamat": "Dekat Jalan Raya Putat Gede, Sukomanunggal, Surabaya",
+    "kategori": "Restoran Steak Jepang",
+    "jam": "",
+    "harga": "Rp 250.000+",
+    "gmaps": "https://www.google.com/maps/place/Angus+House/data=!4m7!3m6!1s0x2dd7fd92803b22d7:0x92d586cd5ae92187!8m2!3d-7.2863121!4d112.6982269!16s%2Fg%2F1pzplmjlx!19sChIJ1yI7gJL91y0RhyHpWs2G1ZI",
     "verified": true
   },
   {
@@ -481,6 +572,19 @@
     "verified": true
   },
   {
+    "id": "api/600171221",
+    "nama": "Atom Cafe",
+    "kecamatan": "Pabean Cantian",
+    "lat": -7.3400942,
+    "lng": 112.7371997,
+    "alamat": "Jalan Bunguran",
+    "kategori": "Mall",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/548178527",
     "nama": "Avere Coffee & Eatery",
     "kecamatan": "Gubeng",
@@ -491,6 +595,19 @@
     "jam": "Buka pukul 12.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Avere+Coffee+%26+Eatery/data=!4m7!3m6!1s0x2dd7fba57901cfe9:0x213d664fb90a4b88!8m2!3d-7.2922643!4d112.7515307!16s%2Fg%2F11rhwf6m4y!19sChIJ6c8BeaX71y0RiEsKuU9mPSE",
+    "verified": true
+  },
+  {
+    "id": "api/547966089",
+    "nama": "Ayam Bakar Wong Solo Karang Pilang",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.3383762,
+    "lng": 112.699492,
+    "alamat": "Jl. Raya Mastrip No.402",
+    "kategori": "Ayam",
+    "jam": "Tutup pukul 20.30",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Ayam+Bakar+Wong+Solo+Karang+Pilang/data=!4m7!3m6!1s0x2dd7fd50c4f6658f:0x367206b3e6a56f7f!8m2!3d-7.3383762!4d112.699492!16s%2Fg%2F11hf4qp_xl!19sChIJj2X2xFD91y0Rf2-l5rMGcjY",
     "verified": true
   },
   {
@@ -543,6 +660,19 @@
     "jam": "Tutup pukul 01.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Bagi+Kopi+Citraland/data=!4m7!3m6!1s0x2dd7fd1fa9f8afbd:0xa028a7a60ee6a80!8m2!3d-7.2942439!4d112.6510499!16s%2Fg%2F11v_1zjmr8!19sChIJva_4qR_91y0RgGruYHqKAgo",
+    "verified": true
+  },
+  {
+    "id": "api/1378666756",
+    "nama": "Bakmie Aloi - Darmo Baru Barat",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2803365,
+    "lng": 112.6973677,
+    "alamat": "Jl. Raya Darmo Baru Barat No.49A",
+    "kategori": "Mi",
+    "jam": "Tutup pukul 22.30",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Bakmie+Aloi+-+Darmo+Baru+Barat/data=!4m7!3m6!1s0x2dd7fd59d2bc5d21:0x5c4cbae764037cdf!8m2!3d-7.2803365!4d112.6973677!16s%2Fg%2F11jt50359y!19sChIJIV280ln91y0R33wDZOe6TFw",
     "verified": true
   },
   {
@@ -608,6 +738,19 @@
     "jam": "Buka 24 jam",
     "harga": "Rp 1–25.000",
     "gmaps": "https://www.google.com/maps/place/BATAS+DESA+REBORN/data=!4m7!3m6!1s0x2dd7fd2018efdb15:0xd34cf2b1df21774c!8m2!3d-7.3034926!4d112.6703193!16s%2Fg%2F11tcbb7zt2!19sChIJFdvvGCD91y0RTHch37HyTNM",
+    "verified": true
+  },
+  {
+    "id": "api/2037822995",
+    "nama": "Bejo Coffe",
+    "kecamatan": "Luar Surabaya",
+    "lat": -7.3518477,
+    "lng": 112.6718171,
+    "alamat": "Luar Surabaya",
+    "kategori": "Kedai Kopi",
+    "jam": "Buka 24 jam",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Bejo+Coffe/data=!4m7!3m6!1s0x2dd7fcd4a09b4a85:0xee51fce5cd6376d4!8m2!3d-7.3518477!4d112.6718171!16s%2Fg%2F11cky7rlcv!19sChIJhUqboNT81y0R1HZjzeX8Ue4",
     "verified": true
   },
   {
@@ -812,7 +955,7 @@
     "lat": -7.2956918,
     "lng": 112.6760619,
     "alamat": "Jalan Lingkar Dalam Barat",
-    "kategori": "",
+    "kategori": "Cafe",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/BONCAFE+GRAHA+FAMILI/data=!4m7!3m6!1s0x2dd7fc4ed26642d7:0x3a2bce579da08e0d!8m2!3d-7.2956918!4d112.6760619!16s%2Fg%2F1hm2sj03y!19sChIJ10Jm0k781y0RDY6gnVfOKzo",
@@ -838,7 +981,7 @@
     "lat": -7.283365,
     "lng": 112.706805,
     "alamat": "Jl. Raya Kupang Indah No.1",
-    "kategori": "",
+    "kategori": "Steak",
     "jam": "Tutup pukul 22.00",
     "harga": "Rp 100–200 rb",
     "gmaps": "https://www.google.com/maps/place/BONCAFE+KUPANG+INDAH/data=!4m7!3m6!1s0x2dd7fc0cc51413f5:0xc9dea6bc94435f61!8m2!3d-7.283365!4d112.706805!16s%2Fg%2F1hm3293mt!19sChIJ9RMUxQz81y0RYV9DlLym3sk",
@@ -851,10 +994,49 @@
     "lat": -7.2891414,
     "lng": 112.6757233,
     "alamat": "Level 2M Pakuwon Mall, Jl. Mayjend. Jonosewojo",
-    "kategori": "",
+    "kategori": "Steak",
     "jam": "Tutup pukul 22.00",
     "harga": "Rp 100–200 rb",
     "gmaps": "https://www.google.com/maps/place/Boncafe+Pakuwon+Mall/data=!4m7!3m6!1s0x2dd7fd3bdcf07a93:0xdac78034b4859331!8m2!3d-7.2891414!4d112.6757233!16s%2Fg%2F11s49p3865!19sChIJk3rw3Dv91y0RMZOFtDSAx9o",
+    "verified": true
+  },
+  {
+    "id": "api/426014298",
+    "nama": "Bonly",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2664218,
+    "lng": 112.6868511,
+    "alamat": "Jl. Darmo Harapan Utara VII No.12 A Blok EY",
+    "kategori": "China",
+    "jam": "",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Bonly/data=!4m7!3m6!1s0x2dd7fe9e9348d4a3:0x183dc832c8e3fed8!8m2!3d-7.2664218!4d112.6868511!16s%2Fg%2F11bxftqrl6!19sChIJo9RIk57-1y0R2P7jyDLIPRg",
+    "verified": true
+  },
+  {
+    "id": "api/969462272",
+    "nama": "Brain Coffee Surabaya",
+    "kecamatan": "Wonokromo",
+    "lat": -7.3029544,
+    "lng": 112.7319984,
+    "alamat": "Dekat Jalan Wonkromo Tangkis, Wonokromo, Surabaya",
+    "kategori": "Kedai Kopi",
+    "jam": "Tutup sementara",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Brain+Coffee+Surabaya/data=!4m7!3m6!1s0x2dd7fbe4a7ffdb87:0x8a817c8c06e14e25!8m2!3d-7.3029544!4d112.7319984!16s%2Fg%2F11f64cflhq!19sChIJh9v_p-T71y0RJU7hBox8gYo",
+    "verified": true
+  },
+  {
+    "id": "api/486687517",
+    "nama": "Breaky Eatery & Desserts Surabaya",
+    "kecamatan": "Krembangan",
+    "lat": -7.2355513,
+    "lng": 112.7342266,
+    "alamat": "Dekat Jalan Rajawali, Krembangan, Surabaya",
+    "kategori": "Indonesia",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Breaky+Eatery+%26+Desserts+Surabaya/data=!4m7!3m6!1s0x2dd7f900226d655b:0x9f5b0ba92308a9d8!8m2!3d-7.2355513!4d112.7342266!16s%2Fg%2F11ml4rb7gg!19sChIJW2VtIgD51y0R2KkII6kLW58",
     "verified": true
   },
   {
@@ -897,13 +1079,26 @@
     "verified": true
   },
   {
+    "id": "api/723598441",
+    "nama": "Bumi Marinir Karang Pilang",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.336836,
+    "lng": 112.6884031,
+    "alamat": "Jl. Ksatria",
+    "kategori": "Komplek Militer",
+    "jam": "",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Bumi+Marinir+Karang+Pilang/data=!4m7!3m6!1s0x2dd7fcb82b8a7d91:0x256260588132521b!8m2!3d-7.336836!4d112.6884031!16s%2Fg%2F11clgmm8l2!19sChIJkX2KK7j81y0RG1IygVhgYiU",
+    "verified": true
+  },
+  {
     "id": "api/1329291284",
     "nama": "Bunbee Korean Bakery and Cafe",
     "kecamatan": "Wonokromo",
     "lat": -7.288463,
     "lng": 112.731333,
     "alamat": "Jl. Indragiri No.8",
-    "kategori": "",
+    "kategori": "Korea",
     "jam": "Tutup pukul 22.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Bunbee+Korean+Bakery+and+Cafe/data=!4m7!3m6!1s0x2dd7fb3fea9269c7:0xe5998872582d503a!8m2!3d-7.288463!4d112.731333!16s%2Fg%2F11qp4ml4c_!19sChIJx2mS6j_71y0ROlAtWHKImeU",
@@ -1124,7 +1319,7 @@
     "lat": -7.2834773,
     "lng": 112.6905212,
     "alamat": "Jalan HR. Muhammad",
-    "kategori": "",
+    "kategori": "Kitchen",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Cafe+Glass+HR+Muhammad/data=!4m7!3m6!1s0x2dd7fc3d9323a679:0x3892100c91ad9155!8m2!3d-7.2834773!4d112.6905212!16s%2Fg%2F11c67rw3p3!19sChIJeaYjkz381y0RVZGtkQwQkjg",
@@ -1137,10 +1332,36 @@
     "lat": -7.2686481,
     "lng": 112.7732453,
     "alamat": "Jalan Ngagel Jaya",
-    "kategori": "",
+    "kategori": "Kitchen",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Cafe+Glass+-+Dharmahusada+186/data=!4m7!3m6!1s0x2dd7fa2a9b3f4783:0x581bfd6ac423b0b3!8m2!3d-7.2686481!4d112.7732453!16s%2Fg%2F1tk1w4tt!19sChIJg0c_myr61y0Rs7AjxGr9G1g",
+    "verified": true
+  },
+  {
+    "id": "api/1429813147",
+    "nama": "Cafe Glass Arjuno",
+    "kecamatan": "Sawahan",
+    "lat": -7.2618394,
+    "lng": 112.7265347,
+    "alamat": "Dekat Jalan Raya Arjuno, Sawahan, Surabaya",
+    "kategori": "Toko Alat Dapur",
+    "jam": "Tutup pukul 21.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Cafe+Glass+Arjuno/data=!4m7!3m6!1s0x2dd7f90b2ff2674d:0xf7f340f7fd5b4d14!8m2!3d-7.2618394!4d112.7265347!16s%2Fg%2F11t6lj4f1b!19sChIJTWfyLwv51y0RFE1b_fdA8_c",
+    "verified": true
+  },
+  {
+    "id": "api/454354030",
+    "nama": "Cafe Goede",
+    "kecamatan": "Mulyorejo",
+    "lat": -7.3078866,
+    "lng": 112.6645323,
+    "alamat": "Jalan Laguna Kejawan Putih Tambak",
+    "kategori": "Restaurant",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
     "verified": true
   },
   {
@@ -1371,7 +1592,7 @@
     "lat": -7.3299078,
     "lng": 112.7280058,
     "alamat": "Dekat Jalan Gayung Kebon Sari, Gayungan, Surabaya",
-    "kategori": "",
+    "kategori": "Sesuai untuk keluarga",
     "jam": "Tutup pukul 23.30",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Cafe+TTM+PLUS+%28TAGANA%29/data=!4m7!3m6!1s0x2dd7fb8926ccc863:0x27e69d140d291194!8m2!3d-7.3299078!4d112.7280058!16s%2Fg%2F11rd5hd6k5!19sChIJY8jMJon71y0RlBEpDRSd5ic",
@@ -1384,7 +1605,7 @@
     "lat": -7.221455,
     "lng": 112.733011,
     "alamat": "Jl. Teluk Kumai Barat No.3",
-    "kategori": "",
+    "kategori": "Dapur Umum",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/cafe+umik/data=!4m7!3m6!1s0x2dd7f916e22a9aeb:0x8ed3c715c0207e8d!8m2!3d-7.221455!4d112.733011!16s%2Fg%2F11khr1kbkw!19sChIJ65oq4hb51y0RjX4gwBXH044",
@@ -1410,10 +1631,23 @@
     "lat": -7.326848,
     "lng": 112.698693,
     "alamat": "Blok AM, Jl. Griya Kebraon Utara No.17",
-    "kategori": "",
+    "kategori": "Bakso",
     "jam": "Tutup pukul 16.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Cafe%27de+%22+NKWK+%22/data=!4m7!3m6!1s0x2dd7fc968b650611:0x9ea938bcc3dac0af!8m2!3d-7.326848!4d112.698693!16s%2Fg%2F11b6hkg3z5!19sChIJEQZli5b81y0Rr8Daw7w4qZ4",
+    "verified": true
+  },
+  {
+    "id": "api/426027321",
+    "nama": "Cak Cuk Surabaya - Ahmad Yani",
+    "kecamatan": "Wonocolo",
+    "lat": -7.3378305,
+    "lng": 112.7296676,
+    "alamat": "Dekat Jalan Jenderal Ahmad Yani, Wonocolo, Surabaya",
+    "kategori": "Toko Pakaian",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Cak+Cuk+Surabaya+-+Ahmad+Yani/data=!4m7!3m6!1s0x2dd7fb457b57f217:0x3e4369ade46f205!8m2!3d-7.3378305!4d112.7296676!16s%2Fg%2F1yj4k3hy4!19sChIJF_JXe0X71y0RBfJG3po25AM",
     "verified": true
   },
   {
@@ -1531,6 +1765,19 @@
     "jam": "Tutup pukul 18.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/ChaCha+ThaiTea+Sukomanunggal/data=!4m7!3m6!1s0x2dd7fff75c060213:0x8ab064fda381fe57!8m2!3d-7.2599795!4d112.7127394!16s%2Fg%2F11kmvq16qn!19sChIJEwIGXPf_1y0RV_6Bo_1ksIo",
+    "verified": true
+  },
+  {
+    "id": "api/2142605135",
+    "nama": "Chasio Garing Madu Hok Siong",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2893647,
+    "lng": 112.7111938,
+    "alamat": "Jl. Mayjen Sungkono FF No.154",
+    "kategori": "China",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Chasio+Garing+Madu+Hok+Siong/data=!4m7!3m6!1s0x2dd7fb8dee1501d9:0xe48dc1df22405ee3!8m2!3d-7.2893647!4d112.7111938!16s%2Fg%2F1tf9dh6q!19sChIJ2QEV7o371y0R415AIt_BjeQ",
     "verified": true
   },
   {
@@ -2015,6 +2262,19 @@
     "verified": true
   },
   {
+    "id": "api/894051107",
+    "nama": "D'paseban",
+    "kecamatan": "Gayungan",
+    "lat": -7.3427896,
+    "lng": 112.7311575,
+    "alamat": "Dekat Jalan Menanggal Timur, Gayungan, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/D%27paseban/data=!4m7!3m6!1s0x2dd7fb1d3ca734a9:0xcb8ed07ea86cb5f2!8m2!3d-7.3427896!4d112.7311575!16s%2Fg%2F11pw0grtxw!19sChIJqTSnPB371y0R8rVsqH7Qjss",
+    "verified": true
+  },
+  {
     "id": "api/846698322",
     "nama": "D'suka Cafe",
     "kecamatan": "Rungkut",
@@ -2099,7 +2359,7 @@
     "lat": -7.3225321,
     "lng": 112.7423232,
     "alamat": "Jalan Raya Jemursari No. 71",
-    "kategori": "",
+    "kategori": "Cafe",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Demandailing+Cafe/data=!4m7!3m6!1s0x2dd7fb147ec16a17:0x627323705bdbc865!8m2!3d-7.3225321!4d112.7423232!16s%2Fg%2F11bt_h9mr_!19sChIJF2rBfhT71y0RZcjbW3Ajc2I",
@@ -2236,6 +2496,58 @@
     "verified": true
   },
   {
+    "id": "api/1173846888",
+    "nama": "Depot Bu Rudy Anjasmoro Surabaya",
+    "kecamatan": "Sawahan",
+    "lat": -7.2586366,
+    "lng": 112.7288035,
+    "alamat": "Dekat Jalan Anjasmoro, Sawahan, Surabaya",
+    "kategori": "Jawa Timur",
+    "jam": "Tutup pukul 20.30",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Depot+Bu+Rudy+Anjasmoro+Surabaya/data=!4m7!3m6!1s0x2dd7fc0eee0d4e31:0x1a0258150efbd999!8m2!3d-7.2586366!4d112.7288035!16s%2Fg%2F1hc4hbb9v!19sChIJMU4N7g781y0Rmdn7DhVYAho",
+    "verified": true
+  },
+  {
+    "id": "api/1319594736",
+    "nama": "Depot Gado-Gado Dupa",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2956888,
+    "lng": 112.7120845,
+    "alamat": "Dekat Jalan Bukit Pakis Timur XIV, Dukuh Pakis, Surabaya",
+    "kategori": "Indonesia",
+    "jam": "Tutup pukul 16.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Depot+Gado-Gado+Dupa/data=!4m7!3m6!1s0x2dd7fc76ef8851ad:0xc8dbae45e52c1a7e!8m2!3d-7.2956888!4d112.7120845!16s%2Fg%2F1pzr5090h!19sChIJrVGI73b81y0Rfhos5UWu28g",
+    "verified": true
+  },
+  {
+    "id": "api/232031666",
+    "nama": "Depot Gang Djangkrik Mayjend Sungkono Surabaya",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2886942,
+    "lng": 112.7091512,
+    "alamat": "Dekat Jalan Mayor Jenderal Sungkono, Dukuh Pakis, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Depot+Gang+Djangkrik+Mayjend+Sungkono+Surabaya/data=!4m7!3m6!1s0x2dd7fc0caa5ea0cd:0xaec6f5048ddc71ae!8m2!3d-7.2886942!4d112.7091512!16s%2Fg%2F1hc2mnvt0!19sChIJzaBeqgz81y0RrnHcjQT1xq4",
+    "verified": true
+  },
+  {
+    "id": "api/1271161870",
+    "nama": "Depot Ikan Bakar Kalianak",
+    "kecamatan": "Asemrowo",
+    "lat": -7.229391,
+    "lng": 112.7015832,
+    "alamat": "Dekat Jalan Raya Kalianak Barat, Asemrowo, Surabaya",
+    "kategori": "Ikan Bakar",
+    "jam": "Tutup pukul 16.30",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Depot+Ikan+Bakar+Kalianak/data=!4m7!3m6!1s0x2dd7fed8aafffff1:0xf35ab8b259840dcf!8m2!3d-7.229391!4d112.7015832!16s%2Fg%2F1pzqcl7fr!19sChIJ8f__qtj-1y0Rzw2EWbK4WvM",
+    "verified": true
+  },
+  {
     "id": "api/1581066741",
     "nama": "Depot jaga raga",
     "kecamatan": "Pabean Cantian",
@@ -2246,6 +2558,19 @@
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Depot+jaga+raga/data=!4m7!3m6!1s0x2dd7f90024828e9f:0x1be6a40d716308f3!8m2!3d-7.2330498!4d112.7307692!16s%2Fg%2F11yzn2sfzz!19sChIJn46CJAD51y0R8whjcQ2k5hs",
+    "verified": true
+  },
+  {
+    "id": "api/1207395651",
+    "nama": "Depot Rosa",
+    "kecamatan": "Sawahan",
+    "lat": -7.2866644,
+    "lng": 112.7180578,
+    "alamat": "Dekat Jalan Dukuh Kupang Timur VIII, Sawahan, Surabaya",
+    "kategori": "Indonesia",
+    "jam": "Tutup pukul 17.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Depot+Rosa/data=!4m7!3m6!1s0x2dd7fbf4e970510f:0x916bfcbc4ff471a9!8m2!3d-7.2866644!4d112.7180578!16s%2Fg%2F11bxgp6mvb!19sChIJD1Fw6fT71y0RqXH0T7z8a5E",
     "verified": true
   },
   {
@@ -2379,6 +2704,19 @@
     "verified": true
   },
   {
+    "id": "api/1421402603",
+    "nama": "Dkriuk Asemrowo",
+    "kecamatan": "Asemrowo",
+    "lat": -7.248258,
+    "lng": 112.7083962,
+    "alamat": "Dekat Jalan Tambak Dalam Baru I C, Asemrowo, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Buka pukul 16.01",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Dkriuk+Asemrowo/data=!4m7!3m6!1s0x2dd7ff002485574d:0x41381d2599bf0729!8m2!3d-7.248258!4d112.7083962!16s%2Fg%2F11yk804k_g!19sChIJTVeFJAD_1y0RKQe_mSUdOEE",
+    "verified": true
+  },
+  {
     "id": "api/174294800",
     "nama": "Dody Cafe",
     "kecamatan": "Karang Pilang",
@@ -2411,7 +2749,7 @@
     "lat": -7.2514516,
     "lng": 112.7080551,
     "alamat": "Dekat Jalan Tambak Mayor III, Asemrowo, Surabaya",
-    "kategori": "",
+    "kategori": "Dapur Umum",
     "jam": "Tutup pukul 21.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Doyan+jajan+cafe%27/data=!4m7!3m6!1s0x2dd7ff66c4cd60e9:0x1a2af076c0fdf21b!8m2!3d-7.2514516!4d112.7080551!16s%2Fg%2F11r_q6h5pj!19sChIJ6WDNxGb_1y0RG_L9wHbwKho",
@@ -2467,6 +2805,19 @@
     "jam": "Tutup pukul 22.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Dwith+Asem+cafe/data=!4m7!3m6!1s0x2dd7fb0f4e1265db:0x48f148c225eef474!8m2!3d-7.3121186!4d112.7498919!16s%2Fg%2F11bxdtmcq5!19sChIJ22USTg_71y0RdPTuJcJI8Ug",
+    "verified": true
+  },
+  {
+    "id": "api/1430769782",
+    "nama": "Eco Surabaya",
+    "kecamatan": "Gubeng",
+    "lat": -7.275983,
+    "lng": 112.7566371,
+    "alamat": "Dekat Jalan Gubeng Kertajaya VII D, Gubeng, Surabaya",
+    "kategori": "Dapur komersial bersama",
+    "jam": "Buka pukul 16.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Eco+Surabaya/data=!4m7!3m6!1s0x2dd7fb6337d38a3b:0x4a9b68f510e78d5d!8m2!3d-7.275983!4d112.7566371!16s%2Fg%2F11fjmmgwmj!19sChIJO4rTN2P71y0RXY3nEPVom0o",
     "verified": true
   },
   {
@@ -2652,6 +3003,19 @@
     "verified": true
   },
   {
+    "id": "api/10715114",
+    "nama": "Entertainment Town Center (ETC) - Kampoeng kuliner wiyung",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.3129219,
+    "lng": 112.7067429,
+    "alamat": "Dekat Jalan Kedurus I, Karang Pilang, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 1–25.000",
+    "gmaps": "https://www.google.com/maps/place/Entertainment+Town+Center+%28ETC%29+-+Kampoeng+kuliner+wiyung/data=!4m7!3m6!1s0x2dd7fc868ee38c89:0xbcb1affdceae7e38!8m2!3d-7.3129219!4d112.7067429!16s%2Fg%2F11fd72c34_!19sChIJiYzjjob81y0ROH6uzv2vsbw",
+    "verified": true
+  },
+  {
     "id": "api/1158382300",
     "nama": "Epilogue coffee Dining social house",
     "kecamatan": "Tegalsari",
@@ -2808,6 +3172,32 @@
     "verified": true
   },
   {
+    "id": "api/733118181",
+    "nama": "Fat Straw Surabaya",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.283112,
+    "lng": 112.68341,
+    "alamat": "Dekat Jalan Mayor Jenderal Jonosewojo, Dukuh Pakis, Surabaya",
+    "kategori": "Bubble Tea",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Fat+Straw+Surabaya/data=!4m7!3m6!1s0x2dd7fc3a204e2d0f:0x57ce3cac8101daed!8m2!3d-7.283112!4d112.68341!16s%2Fg%2F11cm05kgg7!19sChIJDy1OIDr81y0R7doBgaw8zlc",
+    "verified": true
+  },
+  {
+    "id": "api/1551593667",
+    "nama": "Feliz Guest House & Cafe",
+    "kecamatan": "Wonocolo",
+    "lat": -7.2678389,
+    "lng": 112.7116565,
+    "alamat": "Jalan Raya Kendangsari No. 80",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/176861096",
     "nama": "Fey Coffee Break",
     "kecamatan": "Karang Pilang",
@@ -2951,6 +3341,19 @@
     "verified": true
   },
   {
+    "id": "api/919259668",
+    "nama": "FOREMORE CRAB",
+    "kecamatan": "Sukolilo",
+    "lat": -7.3055842,
+    "lng": 112.780706,
+    "alamat": "Dekat Jalan Semampir Kelurahan, Sukolilo, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–150 rb",
+    "gmaps": "https://www.google.com/maps/place/FOREMORE+CRAB/data=!4m7!3m6!1s0x2dd7fbe8a01f44c3:0xe399ee19eca128fe!8m2!3d-7.3055842!4d112.780706!16s%2Fg%2F11lgnmzpb5!19sChIJw0QfoOj71y0R_iih7BnumeM",
+    "verified": true
+  },
+  {
     "id": "api/1574848082",
     "nama": "Foresthree Coffee - Dharmahusada Indah 1",
     "kecamatan": "Mulyorejo",
@@ -2961,6 +3364,19 @@
     "jam": "Tutup pukul 22.00",
     "harga": "Rp 1–25.000",
     "gmaps": "https://www.google.com/maps/place/Foresthree+Coffee+-+Dharmahusada+Indah+1/data=!4m7!3m6!1s0x2dd7fb6d83e7bd43:0x92cf20a2b7d31681!8m2!3d-7.2719379!4d112.7737433!16s%2Fg%2F11fs1rghyd!19sChIJQ73ng2371y0RgRbTt6Igz5I",
+    "verified": true
+  },
+  {
+    "id": "api/1213307329",
+    "nama": "Fork Surabaya",
+    "kecamatan": "Genteng",
+    "lat": -7.2580865,
+    "lng": 112.7380153,
+    "alamat": "Dekat Jalan Tunjungan, Genteng, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Buka 24 jam",
+    "harga": "Rp 50–100 rb",
+    "gmaps": "https://www.google.com/maps/place/Fork+Surabaya/data=!4m7!3m6!1s0x2dd7f9006689085f:0xa0fcdd6bb977b3e3!8m2!3d-7.2580865!4d112.7380153!16s%2Fg%2F11w203wmwt!19sChIJXwiJZgD51y0R47N3uWvd_KA",
     "verified": true
   },
   {
@@ -3094,6 +3510,19 @@
     "verified": true
   },
   {
+    "id": "api/95118589",
+    "nama": "Garasi Ergo",
+    "kecamatan": "Wiyung",
+    "lat": -7.2973303,
+    "lng": 112.681054,
+    "alamat": "Dekat Jalan Boulevard Famili Utara, Wiyung, Surabaya",
+    "kategori": "Masakan Perpaduan Asia",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 25–100 rb",
+    "gmaps": "https://www.google.com/maps/place/Garasi+Ergo/data=!4m7!3m6!1s0x2dd7fc1678b4799f:0xd027c05066cd5ee!8m2!3d-7.2973303!4d112.681054!16s%2Fg%2F11dfgrk2lm!19sChIJn3m0eBb81y0R7tVsBgV8Ag0",
+    "verified": true
+  },
+  {
     "id": "api/166313997",
     "nama": "Garasi Kopi 75",
     "kecamatan": "Dukuh Pakis",
@@ -3130,6 +3559,32 @@
     "jam": "Buka 24 jam",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/GENYOT+HOUSE/data=!4m7!3m6!1s0x2dd7fd6c61eb7101:0xace12a06750598d3!8m2!3d-7.3443734!4d112.6919234!16s%2Fg%2F11v01lxxnq!19sChIJAXHrYWz91y0R05gFdQYq4aw",
+    "verified": true
+  },
+  {
+    "id": "api/835782091",
+    "nama": "Geprek Milenial, Dukuh Pakis",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2937547,
+    "lng": 112.7090204,
+    "alamat": "Dekat Jalan Dukuh Pakis II, Dukuh Pakis, Surabaya",
+    "kategori": "Makanan Siap Saji",
+    "jam": "Tutup pukul 21.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Geprek+Milenial,+Dukuh+Pakis/data=!4m7!3m6!1s0x2dd7fdc49e30c3dd:0xd5555604d35d583e!8m2!3d-7.2937547!4d112.7090204!16s%2Fg%2F11ml058jl4!19sChIJ3cMwnsT91y0RPlhd0wRWVdU",
+    "verified": true
+  },
+  {
+    "id": "api/552940687",
+    "nama": "Geprekin Wonocolo",
+    "kecamatan": "Wonocolo",
+    "lat": -7.3181785,
+    "lng": 112.7377083,
+    "alamat": "Dekat Jalan Wonocolo Gang Benteng II, Wonocolo, Surabaya",
+    "kategori": "Ayam Penyet",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 1–25.000",
+    "gmaps": "https://www.google.com/maps/place/Geprekin+Wonocolo/data=!4m7!3m6!1s0x2dd7fbaf1b272273:0x112bc0b2dd876e54!8m2!3d-7.3181785!4d112.7377083!16s%2Fg%2F11s4dghwh8!19sChIJcyInG6_71y0RVG6H3bLAKxE",
     "verified": true
   },
   {
@@ -3315,6 +3770,19 @@
     "verified": true
   },
   {
+    "id": "api/1579109158",
+    "nama": "GL8 RESTO",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2729269,
+    "lng": 112.6987481,
+    "alamat": "Dekat Jalan Pattimura, Sukomanunggal, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/GL8+RESTO/data=!4m7!3m6!1s0x2dd7fc1c4051059d:0x4662f11a29b3bc0c!8m2!3d-7.2729269!4d112.6987481!16s%2Fg%2F11bc7nthx3!19sChIJnQVRQBz81y0RDLyzKRrxYkY",
+    "verified": true
+  },
+  {
     "id": "api/905486701",
     "nama": "Glossus Coffee",
     "kecamatan": "Karang Pilang",
@@ -3351,6 +3819,19 @@
     "jam": "Tutup pukul 20.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/GO+Terrace+Cafe/data=!4m7!3m6!1s0x2dd7fd87cfe303e3:0x3ccaceca3664542c!8m2!3d-7.3190934!4d112.697656!16s%2Fg%2F11q8y7rjyz!19sChIJ4wPjz4f91y0RLFRkNsrOyjw",
+    "verified": true
+  },
+  {
+    "id": "api/913024508",
+    "nama": "Gojumong Korean BBQ Surabaya",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.281358,
+    "lng": 112.6843449,
+    "alamat": "Dekat Jalan Mayor Jenderal Jonosewojo, Dukuh Pakis, Surabaya",
+    "kategori": "BBQ Korea",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Gojumong+Korean+BBQ+Surabaya/data=!4m7!3m6!1s0x2dd7fc3a4e24e635:0xa89d6df899a99408!8m2!3d-7.281358!4d112.6843449!16s%2Fg%2F1pzq002zd!19sChIJNeYkTjr81y0RCJSpmfhtnag",
     "verified": true
   },
   {
@@ -3416,6 +3897,19 @@
     "jam": "Buka 24 jam",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Goza+Coffee+Surabaya/data=!4m7!3m6!1s0x2dd7f90a91a8c13d:0x7c9f17ef07864779!8m2!3d-7.2522876!4d112.7325303!16s%2Fg%2F11nbmbznqx!19sChIJPcGokQr51y0ReUeGB-8Xn3w",
+    "verified": true
+  },
+  {
+    "id": "api/1108622310",
+    "nama": "GR Café (Gue Rasa ini Café)",
+    "kecamatan": "Wonokromo",
+    "lat": -7.3211861,
+    "lng": 112.7070367,
+    "alamat": "Jalan Bung Tomo No. 30",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
     "verified": true
   },
   {
@@ -3510,6 +4004,32 @@
     "verified": true
   },
   {
+    "id": "api/661542873",
+    "nama": "Gubug Makan Mang Engking Gubeng Surabaya",
+    "kecamatan": "Tambaksari",
+    "lat": -7.2671284,
+    "lng": 112.7526298,
+    "alamat": "Jl. Gubeng Masjid",
+    "kategori": "Sunda",
+    "jam": "Tutup pukul 21.30",
+    "harga": "Rp 50–150 rb",
+    "gmaps": "https://www.google.com/maps/place/Gubug+Makan+Mang+Engking+Gubeng+Surabaya/data=!4m7!3m6!1s0x2dd7fb27e4e5d3f5:0x1f44be80d59668d1!8m2!3d-7.2671284!4d112.7526298!16s%2Fg%2F11tmdwt8wm!19sChIJ9dPl5Cf71y0R0WiW1YC-RB8",
+    "verified": true
+  },
+  {
+    "id": "api/2067541044",
+    "nama": "Gubug Makan Mang Engking Yani Golf Surabaya",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.3022193,
+    "lng": 112.7155317,
+    "alamat": "Dukuh Pakis, Surabaya",
+    "kategori": "Sesuai untuk keluarga",
+    "jam": "Tutup pukul 21.30",
+    "harga": "Rp 50–150 rb",
+    "gmaps": "https://www.google.com/maps/place/Gubug+Makan+Mang+Engking+Yani+Golf+Surabaya/data=!4m7!3m6!1s0x2dd7fdcb76a8d9e1:0xc7c2b5c3808d53a6!8m2!3d-7.3022193!4d112.7155317!16s%2Fg%2F11twrtk_0p!19sChIJ4dmodsv91y0RplONgMO1wsc",
+    "verified": true
+  },
+  {
     "id": "api/1027243767",
     "nama": "HaHa Cafe mulyosari",
     "kecamatan": "Mulyorejo",
@@ -3594,10 +4114,23 @@
     "lat": -7.2560806,
     "lng": 112.7476695,
     "alamat": "Dekat Jalan Ambengan, Genteng, Surabaya",
-    "kategori": "",
+    "kategori": "Timur Tengah",
     "jam": "Tutup pukul 22.00",
     "harga": "Rp 75–100 rb",
     "gmaps": "https://www.google.com/maps/place/HAMRA+CAFE+%26+RESTO/data=!4m7!3m6!1s0x2dd7f94943171221:0x45245ec18f556025!8m2!3d-7.2560806!4d112.7476695!16s%2Fg%2F11k4s4w49f!19sChIJIRIXQ0n51y0RJWBVj8FeJEU",
+    "verified": true
+  },
+  {
+    "id": "api/179942420",
+    "nama": "Han Palace Chinese Restaurant",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2798034,
+    "lng": 112.7076059,
+    "alamat": "Jl. Raya Kupang Indah.33-37 Kec. Dukuhpakis Surabaya, Jawa Timur 60225",
+    "kategori": "China",
+    "jam": "",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Han+Palace+Chinese+Restaurant/data=!4m7!3m6!1s0x2dd7fc15eeefefeb:0xaf711c5af2df6c36!8m2!3d-7.2798034!4d112.7076059!16s%2Fg%2F11bw1gl0vf!19sChIJ6-_v7hX81y0RNmzf8locca8",
     "verified": true
   },
   {
@@ -3611,6 +4144,19 @@
     "jam": "Tutup pukul 21.30",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Han%E2%80%99s+Coffee+Surabaya/data=!4m7!3m6!1s0x2dd7fdd9151ed3d7:0x28bf9e74611ed3e!8m2!3d-7.3313963!4d112.6999979!16s%2Fg%2F11t1bzh_b_!19sChIJ19MeFdn91y0RPu0RRuf5iwI",
+    "verified": true
+  },
+  {
+    "id": "api/2086076187",
+    "nama": "Happy Puppy Mayjend Sungkono",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2921813,
+    "lng": 112.7183123,
+    "alamat": "Dekat Jalan Kris Kencana Baru, Dukuh Pakis, Surabaya",
+    "kategori": "Bar Karaoke",
+    "jam": "Tutup pukul 03.00",
+    "harga": "Rp 50–150 rb",
+    "gmaps": "https://www.google.com/maps/place/Happy+Puppy+Mayjend+Sungkono/data=!4m7!3m6!1s0x2dd7fb8a34d1b1e9:0x978f76032005f750!8m2!3d-7.2921813!4d112.7183123!16s%2Fg%2F11b66k1ns_!19sChIJ6bHRNIr71y0RUPcFIAN2j5c",
     "verified": true
   },
   {
@@ -3653,6 +4199,32 @@
     "verified": true
   },
   {
+    "id": "api/1158598973",
+    "nama": "Healthy, Daily, Kids Catering By Kalma",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2669103,
+    "lng": 112.6940813,
+    "alamat": "Dekat Jalan Satelit Timur II, Sukomanunggal, Surabaya",
+    "kategori": "Katering",
+    "jam": "",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Healthy,+Daily,+Kids+Catering+By+Kalma/data=!4m7!3m6!1s0x2dd7fdd142daf381:0xa1ae6200ef9dd263!8m2!3d-7.2669103!4d112.6940813!16s%2Fg%2F11qb3dp1j4!19sChIJgfPaQtH91y0RY9Kd7wBirqE",
+    "verified": true
+  },
+  {
+    "id": "api/1235588466",
+    "nama": "Hedon Estate | Kitchen & Lounge",
+    "kecamatan": "Gubeng",
+    "lat": -7.2887285,
+    "lng": 112.7503311,
+    "alamat": "Dekat Jalan Ngagel Timur, Gubeng, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 00.00",
+    "harga": "Rp 50–125 rb",
+    "gmaps": "https://www.google.com/maps/place/Hedon+Estate+%7C+Kitchen+%26+Lounge/data=!4m7!3m6!1s0x2dd7fb7161567657:0x1d4a728476af8fe4!8m2!3d-7.2887285!4d112.7503311!16s%2Fg%2F11s5csw5dg!19sChIJV3ZWYXH71y0R5I-vdoRySh0",
+    "verified": true
+  },
+  {
     "id": "api/1434530258",
     "nama": "Hi Kopi Surabaya",
     "kecamatan": "Wiyung",
@@ -3663,6 +4235,19 @@
     "jam": "Tutup pukul 20.00",
     "harga": "Rp 1–25.000",
     "gmaps": "https://www.google.com/maps/place/Hi+Kopi+Surabaya/data=!4m7!3m6!1s0x2dd7fd85ec2b6759:0x8162112e3015b725!8m2!3d-7.3135251!4d112.6775726!16s%2Fg%2F11kk852t42!19sChIJWWcr7IX91y0RJbcVMC4RYoE",
+    "verified": true
+  },
+  {
+    "id": "api/1072927897",
+    "nama": "High Point Cafe Speciality",
+    "kecamatan": "Wonocolo",
+    "lat": -7.3371031,
+    "lng": 112.7383796,
+    "alamat": "Jalan Siwalankerto No. 161-165",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
     "verified": true
   },
   {
@@ -3689,6 +4274,19 @@
     "jam": "Tutup pukul 22.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Hoki+Coffee/data=!4m7!3m6!1s0x2dd7fd9c74259691:0x444257426537edd6!8m2!3d-7.2696508!4d112.6787149!16s%2Fg%2F11p3h4kyys!19sChIJkZYldJz91y0R1u03ZUJXQkQ",
+    "verified": true
+  },
+  {
+    "id": "api/1872239685",
+    "nama": "Hollywood Surabaya",
+    "kecamatan": "Wonocolo",
+    "lat": -7.3162762,
+    "lng": 112.7352576,
+    "alamat": "Dekat Jalan Margorejo Indah, Wonocolo, Surabaya",
+    "kategori": "Pujasera",
+    "jam": "Tutup pukul 23.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Hollywood+Surabaya/data=!4m7!3m6!1s0x2dd7fb7b35909f83:0x69315b922a804f57!8m2!3d-7.3162762!4d112.7352576!16s%2Fg%2F11p59fw7r5!19sChIJg5-QNXv71y0RV0-AKpJbMWk",
     "verified": true
   },
   {
@@ -3796,6 +4394,19 @@
     "verified": true
   },
   {
+    "id": "api/1871588518",
+    "nama": "Independent Coffee & Roastery",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.27781,
+    "lng": 112.691671,
+    "alamat": "Dekat Jalan Raya Darmo Permai III, Sukomanunggal, Surabaya",
+    "kategori": "Pemasok mesin kopi",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Independent+Coffee+%26+Roastery/data=!4m7!3m6!1s0x2dd7ff9b72d732d7:0x81f18503d44dd543!8m2!3d-7.27781!4d112.691671!16s%2Fg%2F11g1pcyml9!19sChIJ1zLXcpv_1y0RQ9VN1AOF8YE",
+    "verified": true
+  },
+  {
     "id": "api/208182526",
     "nama": "Indi Kopi Kenjeran (Enjoy For Everyone)",
     "kecamatan": "Mulyorejo",
@@ -3845,6 +4456,32 @@
     "jam": "Tutup pukul 21.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Ishio+-+Semampir/data=!4m7!3m6!1s0x2dd7fb007aac88fb:0xc3d7e09845eecb4d!8m2!3d-7.3066473!4d112.7787143!16s%2Fg%2F11y9xw_1mm!19sChIJ-4isegD71y0RTcvuRZjg18M",
+    "verified": true
+  },
+  {
+    "id": "api/451767357",
+    "nama": "Jade Imperial",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2803318,
+    "lng": 112.7075095,
+    "alamat": "Jl. Raya Kupang Indah No.27",
+    "kategori": "China",
+    "jam": "",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Jade+Imperial/data=!4m7!3m6!1s0x2dd7fc0ee1826af1:0x82e54769a605eae1!8m2!3d-7.2803318!4d112.7075095!16s%2Fg%2F1tlfs5nj!19sChIJ8WqC4Q781y0R4eoFpmlH5YI",
+    "verified": true
+  },
+  {
+    "id": "api/200639628",
+    "nama": "Jambuluwak Coffee",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.3349517,
+    "lng": 112.6981326,
+    "alamat": "Dekat Jalan Kebraon II, Karang Pilang, Surabaya",
+    "kategori": "Grosir Kopi",
+    "jam": "Buka 24 jam",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Jambuluwak+Coffee/data=!4m7!3m6!1s0x2dd7fd55f9e468cb:0xd932e52407b798bd!8m2!3d-7.3349517!4d112.6981326!16s%2Fg%2F11g0zx876k!19sChIJy2jk-VX91y0RvZi3ByTlMtk",
     "verified": true
   },
   {
@@ -4095,6 +4732,32 @@
     "verified": true
   },
   {
+    "id": "api/649922500",
+    "nama": "Kafe Sarvatra",
+    "kecamatan": "Wonokromo",
+    "lat": -7.3215382,
+    "lng": 112.6778421,
+    "alamat": "Jalan Sidoresmo VII",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
+    "id": "api/1110044537",
+    "nama": "KAMARASA EATERY & COFFEE",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2736949,
+    "lng": 112.6987509,
+    "alamat": "Jl. Sukomanunggal Jaya No.28",
+    "kategori": "Kafe",
+    "jam": "Tutup sementara",
+    "harga": "Rp 25–125 rb",
+    "gmaps": "https://www.google.com/maps/place/KAMARASA+EATERY+%26+COFFEE/data=!4m7!3m6!1s0x2dd7fd0077121bed:0xeb99f0a2e3d05aa4!8m2!3d-7.2736949!4d112.6987509!16s%2Fg%2F11xs7v8sj8!19sChIJ7RsSdwD91y0RpFrQ46Lwmes",
+    "verified": true
+  },
+  {
     "id": "api/853462098",
     "nama": "Kampoeng Steak Wiyung",
     "kecamatan": "Wiyung",
@@ -4108,6 +4771,32 @@
     "verified": true
   },
   {
+    "id": "api/959600227",
+    "nama": "Kampung Kecil Wiyung",
+    "kecamatan": "Wiyung",
+    "lat": -7.3117095,
+    "lng": 112.6850118,
+    "alamat": "Dekat Jalan Raya Menganti, Wiyung, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Kampung+Kecil+Wiyung/data=!4m7!3m6!1s0x2dd7fd0048507c1f:0xd1c233aa1c1bef63!8m2!3d-7.3117095!4d112.6850118!16s%2Fg%2F11w_k3ss7y!19sChIJH3xQSAD91y0RY-8bHKozwtE",
+    "verified": true
+  },
+  {
+    "id": "api/1066491196",
+    "nama": "Kang Bingsoo (Korean Ice Cream)",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2843619,
+    "lng": 112.7006349,
+    "alamat": "Dekat Jalan Raya Darmo Permai Timur, Sukomanunggal, Surabaya",
+    "kategori": "Es Krim",
+    "jam": "Buka pukul 15.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Kang+Bingsoo+%28Korean+Ice+Cream%29/data=!4m7!3m6!1s0x2dd7fdc961073bb9:0xc93536513d71bb56!8m2!3d-7.2843619!4d112.7006349!16s%2Fg%2F11v5bzk7_c!19sChIJuTsHYcn91y0RVrtxPVE2Nck",
+    "verified": true
+  },
+  {
     "id": "api/1020900089",
     "nama": "Kanopi - Makan Nongkrong Ngopi",
     "kecamatan": "Wonocolo",
@@ -4118,6 +4807,19 @@
     "jam": "Tutup pukul 22.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Kanopi+-+Makan+Nongkrong+Ngopi/data=!4m7!3m6!1s0x2dd7fbb22525962f:0x8caffe2a5ac486ea!8m2!3d-7.32156!4d112.7462699!16s%2Fg%2F11s3cl17s3!19sChIJL5YlJbL71y0R6obEWir-r4w",
+    "verified": true
+  },
+  {
+    "id": "api/2017792187",
+    "nama": "Karang Pilang",
+    "kecamatan": "Luar Surabaya",
+    "lat": -7.3408149,
+    "lng": 112.7059862,
+    "alamat": "Jl. Kenari",
+    "kategori": "Restoran",
+    "jam": "",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Karang+Pilang/data=!4m7!3m6!1s0x2dd7fcafa16c7107:0xf8ea741fd892ad6!8m2!3d-7.3408149!4d112.7059862!16s%2Fg%2F11w8qt_t57!19sChIJB3Fsoa_81y0R1iqJ_UGnjg8",
     "verified": true
   },
   {
@@ -4173,6 +4875,32 @@
     "verified": true
   },
   {
+    "id": "api/536969358",
+    "nama": "Kayu - Srijaya",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.287282,
+    "lng": 112.7065766,
+    "alamat": "Dekat Jalan Putat Gede Indah, Sukomanunggal, Surabaya",
+    "kategori": "Jepang",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Kayu+-+Srijaya/data=!4m7!3m6!1s0x2dd7fc74e1edfb29:0x53ef8cdb8e1e0a2f!8m2!3d-7.287282!4d112.7065766!16s%2Fg%2F1pzv3k65x!19sChIJKfvt4XT81y0RLwoejtuM71M",
+    "verified": true
+  },
+  {
+    "id": "api/73229505",
+    "nama": "KEBON KOTA TROPICAL GARDEN RESTAURANT & HALL",
+    "kecamatan": "Wiyung",
+    "lat": -7.3126739,
+    "lng": 112.7048741,
+    "alamat": "Dekat Jalan Raya Wiyung, Wiyung, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/KEBON+KOTA+TROPICAL+GARDEN+RESTAURANT+%26+HALL/data=!4m7!3m6!1s0x2dd7feb5c0be9709:0x82bc9a88a308143c!8m2!3d-7.3126739!4d112.7048741!16s%2Fg%2F1hm3k2g3r!19sChIJCZe-wLX-1y0RPBQIo4iavII",
+    "verified": true
+  },
+  {
     "id": "api/908775111",
     "nama": "Kedai 58",
     "kecamatan": "Bubutan",
@@ -4209,6 +4937,19 @@
     "jam": "Buka pukul 17.00",
     "harga": "Rp 1–25.000",
     "gmaps": "https://www.google.com/maps/place/Kedai+Atas+Atap+-+Siwalankerto+Tengah/data=!4m7!3m6!1s0x2dd7fb00e108b457:0xef51bc56bb3b4bfd!8m2!3d-7.3359461!4d112.7307382!16s%2Fg%2F11trrqlnc1!19sChIJV7QI4QD71y0R_Us7u1a8Ue8",
+    "verified": true
+  },
+  {
+    "id": "api/518946149",
+    "nama": "Kedai BIA Dukuh Pakis",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2938672,
+    "lng": 112.7097048,
+    "alamat": "Dekat Jalan Dukuh Pakis II, Dukuh Pakis, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Buka pukul 14.00",
+    "harga": "Rp 1–25.000",
+    "gmaps": "https://www.google.com/maps/place/Kedai+BIA+Dukuh+Pakis/data=!4m7!3m6!1s0x2dd7fdc1a10d0c29:0xeccd1716e224196f!8m2!3d-7.2938672!4d112.7097048!16s%2Fg%2F11v5wm2j5z!19sChIJKQwNocH91y0Rbxkk4hYXzew",
     "verified": true
   },
   {
@@ -4560,6 +5301,19 @@
     "jam": "Tutup pukul 02.00",
     "harga": "Rp 1–25.000",
     "gmaps": "https://www.google.com/maps/place/Kipuk+Coffee/data=!4m7!3m6!1s0x2dd7f93d0a3ced4f:0x3b77a2546354c10f!8m2!3d-7.2571192!4d112.6481063!16s%2Fg%2F11dymvznjx!19sChIJT-08Cj351y0RD8FUY1Sidzs",
+    "verified": true
+  },
+  {
+    "id": "api/1304666390",
+    "nama": "Kirei",
+    "kecamatan": "Wiyung",
+    "lat": -7.3137964,
+    "lng": 112.6949203,
+    "alamat": "Dekat Jalan Raya Wiyung, Wiyung, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Kirei/data=!4m7!3m6!1s0x2dd7fd0049966a59:0x2105588a90a56e9b!8m2!3d-7.3137964!4d112.6949203!16s%2Fg%2F11lzr6tyg6!19sChIJWWqWSQD91y0Rm26lkIpYBSE",
     "verified": true
   },
   {
@@ -5167,7 +5921,7 @@
     "lat": -7.2948389,
     "lng": 112.6752565,
     "alamat": "Jalan Mayor Jenderal Jonosewojo",
-    "kategori": "",
+    "kategori": "Cafe",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Kudos+Cafe+-+Pakuwon+Square/data=!4m7!3m6!1s0x2dd7fc49d6eaaaab:0x37c978891819367f!8m2!3d-7.2948389!4d112.6752565!16s%2Fg%2F11bx4bhk3w!19sChIJq6rq1kn81y0RfzYZGIl4yTc",
@@ -5239,6 +5993,45 @@
     "verified": true
   },
   {
+    "id": "api/464268640",
+    "nama": "Layali Shisha Cafe and Lounge",
+    "kecamatan": "Gubeng",
+    "lat": -7.271529,
+    "lng": 112.751843,
+    "alamat": "Jalan Sumatera No. 31",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
+    "id": "api/1297390345",
+    "nama": "Layar Seafood",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2937027,
+    "lng": 112.707384,
+    "alamat": "Dekat Jalan KH Abdul Wahab Siamin, Dukuh Pakis, Surabaya",
+    "kategori": "Hidangan Laut",
+    "jam": "Tutup pukul 21.30",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Layar+Seafood/data=!4m7!3m6!1s0x2dd7fc7a4e47c44d:0x4daf76d21ed7ac8e!8m2!3d-7.2937027!4d112.707384!16s%2Fg%2F1hm5d8pc0!19sChIJTcRHTnr81y0RjqzXHtJ2r00",
+    "verified": true
+  },
+  {
+    "id": "api/1886292103",
+    "nama": "Le Green Coffee Surabaya - Indonesian Coffee Supplier",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2792966,
+    "lng": 112.6867237,
+    "alamat": "Dekat Jalan Raya Darmo Permai, Dukuh Pakis, Surabaya",
+    "kategori": "Grosir Kopi",
+    "jam": "Tutup pukul 17.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Le+Green+Coffee+Surabaya+-+Indonesian+Coffee+Supplier/data=!4m7!3m6!1s0x2dd7fdc6dcd92877:0x26398048b278ba17!8m2!3d-7.2792966!4d112.6867237!16s%2Fg%2F11v6jhhrm_!19sChIJdyjZ3Mb91y0RF7p4skiAOSY",
+    "verified": true
+  },
+  {
     "id": "api/1368209674",
     "nama": "Lekker Story By Lecoffa",
     "kecamatan": "Wonocolo",
@@ -5262,6 +6055,32 @@
     "jam": "Buka 24 jam",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/leo+cafe/data=!4m7!3m6!1s0x2dd7fcba9282a3ff:0xea6e7293203e0300!8m2!3d-7.3386063!4d112.7004804!16s%2Fg%2F11f15bj4j0!19sChIJ_6OCkrr81y0RAAM-IJNybuo",
+    "verified": true
+  },
+  {
+    "id": "api/1927763266",
+    "nama": "Lesehan Sumber Sari",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.3325776,
+    "lng": 112.7035863,
+    "alamat": "Dekat Jalan Kemlaten Baru, Karang Pilang, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Lesehan+Sumber+Sari/data=!4m7!3m6!1s0x2dd7fca32dd1682f:0x1ea8cc1c7cb90d6!8m2!3d-7.3325776!4d112.7035863!16s%2Fg%2F11c3175dhn!19sChIJL2jRLaP81y0R1pDLx8GM6gE",
+    "verified": true
+  },
+  {
+    "id": "api/1431379644",
+    "nama": "Libby cafe",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2946053,
+    "lng": 112.7345115,
+    "alamat": "Jalan Raya Satelit Selatan No. 2",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
     "verified": true
   },
   {
@@ -5369,6 +6188,19 @@
     "verified": true
   },
   {
+    "id": "api/805830560",
+    "nama": "Loft Tea House",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2821497,
+    "lng": 112.6956107,
+    "alamat": "Dekat Jalan Raya Darmo Permai I, Dukuh Pakis, Surabaya",
+    "kategori": "Kedai Teh",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Loft+Tea+House/data=!4m7!3m6!1s0x2dd7fdea9294dc83:0x1e76d6f041c6a9f1!8m2!3d-7.2821497!4d112.6956107!16s%2Fg%2F11kqr0_3j2!19sChIJg9yUkur91y0R8anGQfDWdh4",
+    "verified": true
+  },
+  {
     "id": "api/142067082",
     "nama": "Loko Cafe Surabaya - Stasiun Gubeng Surabaya",
     "kecamatan": "Tambaksari",
@@ -5460,6 +6292,19 @@
     "verified": true
   },
   {
+    "id": "api/1174244895",
+    "nama": "Madame Chang Darmo Permai",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.283391,
+    "lng": 112.6936763,
+    "alamat": "Dekat Jalan Raya Darmo Permai I, Dukuh Pakis, Surabaya",
+    "kategori": "Makanan Sehat",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 50–100 rb",
+    "gmaps": "https://www.google.com/maps/place/Madame+Chang+Darmo+Permai/data=!4m7!3m6!1s0x2dd7fc1667dcc095:0x3c6dec74ec7cc4a3!8m2!3d-7.283391!4d112.6936763!16s%2Fg%2F11b6_670gh!19sChIJlcDcZxb81y0Ro8R87HTsbTw",
+    "verified": true
+  },
+  {
     "id": "api/1330647787",
     "nama": "MADANI SOCIETY Coffee Surabaya",
     "kecamatan": "Gubeng",
@@ -5509,6 +6354,19 @@
     "jam": "Tutup pukul 22.30",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/MaJstro/data=!4m7!3m6!1s0x2dd7fd5221682bd9:0x13f357e85521405b!8m2!3d-7.2823957!4d112.683255!16s%2Fg%2F11tp28wwg6!19sChIJ2StoIVL91y0RW0AhVehX8xM",
+    "verified": true
+  },
+  {
+    "id": "api/1953009413",
+    "nama": "Mang Kabayan Surabaya",
+    "kecamatan": "Jambangan",
+    "lat": -7.3222804,
+    "lng": 112.7211883,
+    "alamat": "Jl. Ketintang Madya No.156",
+    "kategori": "Sunda",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 25–125 rb",
+    "gmaps": "https://www.google.com/maps/place/Mang+Kabayan+Surabaya/data=!4m7!3m6!1s0x2dd7fbd62106b651:0x971c467c5349fb27!8m2!3d-7.3222804!4d112.7211883!16s%2Fg%2F11rh099b4h!19sChIJUbYGIdb71y0RJ_tJU3xGHJc",
     "verified": true
   },
   {
@@ -5681,6 +6539,19 @@
     "verified": true
   },
   {
+    "id": "api/1262766911",
+    "nama": "Medicine Cafe",
+    "kecamatan": "Tambaksari",
+    "lat": -7.2678389,
+    "lng": 112.7116565,
+    "alamat": "Jalan Kedung Sroko",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/1727430548",
     "nama": "Meet Coffee & Eatery",
     "kecamatan": "Tandes",
@@ -5700,7 +6571,7 @@
     "lat": -7.265709,
     "lng": 112.6665685,
     "alamat": "Dekat Jalan Manukan Tengah, Tandes, Surabaya",
-    "kategori": "",
+    "kategori": "Dapur Umum",
     "jam": "Tutup pukul 21.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Mentari+Cafe/data=!4m7!3m6!1s0x2dd7fdc281ff1499:0x55f19a21ef388591!8m2!3d-7.265709!4d112.6665685!16s%2Fg%2F11p5lpv6vq!19sChIJmRT_gcL91y0RkYU47yGa8VU",
@@ -5730,6 +6601,45 @@
     "jam": "",
     "harga": "Rp 1–50.000",
     "gmaps": "https://www.google.com/maps/place/MIDSCHOOL+CULTURE/data=!4m7!3m6!1s0x2dd7fb0010d4b111:0x33701221dac1e5d2!8m2!3d-7.2691588!4d112.7287528!16s%2Fg%2F11w7cb7jkz!19sChIJEbHUEAD71y0R0uXB2iEScDM",
+    "verified": true
+  },
+  {
+    "id": "api/188476528",
+    "nama": "Mie Mapan",
+    "kecamatan": "Gayungan",
+    "lat": -7.3362936,
+    "lng": 112.7194854,
+    "alamat": "Jl. Gayungsari Barat No.109",
+    "kategori": "Mi",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Mie+Mapan/data=!4m7!3m6!1s0x2dd7fb59a08d7517:0x83d49a45960ec53e!8m2!3d-7.3362936!4d112.7194854!16s%2Fg%2F11dzxcchrb!19sChIJF3WNoFn71y0RPsUOlkWa1IM",
+    "verified": true
+  },
+  {
+    "id": "api/728100344",
+    "nama": "Mie Mlete",
+    "kecamatan": "Sawahan",
+    "lat": -7.2604146,
+    "lng": 112.7251334,
+    "alamat": "Dekat Jalan Kawi, Sawahan, Surabaya",
+    "kategori": "Restoran makanan pedesaan",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 1–25.000",
+    "gmaps": "https://www.google.com/maps/place/Mie+Mlete/data=!4m7!3m6!1s0x2dd7f950f6c9d911:0x819061510430d700!8m2!3d-7.2604146!4d112.7251334!16s%2Fg%2F11c5_86lny!19sChIJEdnJ9lD51y0RANcwBFFhkIE",
+    "verified": true
+  },
+  {
+    "id": "api/398368055",
+    "nama": "Ming Garden",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.285624,
+    "lng": 112.6987134,
+    "alamat": "Jl. Mayjen HR. Muhammad No.19",
+    "kategori": "China",
+    "jam": "",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Ming+Garden/data=!4m7!3m6!1s0x2dd7fc13eca9e959:0x15fd111435cb8723!8m2!3d-7.285624!4d112.6987134!16s%2Fg%2F1tdnt9dw!19sChIJWemp7BP81y0RI4fLNRQR_RU",
     "verified": true
   },
   {
@@ -5889,6 +6799,19 @@
     "verified": true
   },
   {
+    "id": "api/1411855953",
+    "nama": "Myoung Ga",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2835531,
+    "lng": 112.685808,
+    "alamat": "Komplek Ruko Surya Inti Permata, Puri Matahari Jl. Mayjen HR. Muhammad No.181",
+    "kategori": "Korea",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Myoung+Ga/data=!4m7!3m6!1s0x2dd7fc3c7388a301:0x170f0c7ebc8500c!8m2!3d-7.2835531!4d112.685808!16s%2Fg%2F1pzrgqprn!19sChIJAaOIczz81y0RDFDI68fwcAE",
+    "verified": true
+  },
+  {
     "id": "api/1822490964",
     "nama": "N'DAWET KEBRAON",
     "kecamatan": "Karang Pilang",
@@ -6006,6 +6929,19 @@
     "verified": true
   },
   {
+    "id": "api/1733616488",
+    "nama": "Noach Cafe & Bistro",
+    "kecamatan": "Tegalsari",
+    "lat": -7.2639248,
+    "lng": 112.742266,
+    "alamat": "Jalan Pregolan No. 4",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/1267307561",
     "nama": "Noia Coffee & Co",
     "kecamatan": "Rungkut",
@@ -6032,6 +6968,19 @@
     "verified": true
   },
   {
+    "id": "api/1636340866",
+    "nama": "Noor Ayla (Arabic Restaurant)",
+    "kecamatan": "Pabean Cantian",
+    "lat": -7.2310664,
+    "lng": 112.7407953,
+    "alamat": "Dekat Jalan Kalimas Madya I, Pabean Cantian, Surabaya",
+    "kategori": "Restoran Arab",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Noor+Ayla+%28Arabic+Restaurant%29/data=!4m7!3m6!1s0x2dd7f958658cc7e1:0x1928ab3177684a6c!8m2!3d-7.2310664!4d112.7407953!16s%2Fg%2F11rfc7v4tm!19sChIJ4ceMZVj51y0RbEpodzGrKBk",
+    "verified": true
+  },
+  {
     "id": "api/660585620",
     "nama": "Nore Kaffe & Eatery",
     "kecamatan": "Krembangan",
@@ -6042,6 +6991,19 @@
     "jam": "Tutup pukul 21.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Nore+Kaffe+%26+Eatery/data=!4m7!3m6!1s0x2dd7f9d7ba0058db:0xabdc786eda2de422!8m2!3d-7.2398617!4d112.7316518!16s%2Fg%2F11vz5_h4g4!19sChIJ21gAutf51y0RIuQt2m543Ks",
+    "verified": true
+  },
+  {
+    "id": "api/1548104549",
+    "nama": "Nosh By Daily Bros",
+    "kecamatan": "Sawahan",
+    "lat": -7.2699591,
+    "lng": 112.7188341,
+    "alamat": "Dekat Jalan Banyu Urip, Sawahan, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Nosh+By+Daily+Bros/data=!4m7!3m6!1s0x2dd7fb261f9a7ac1:0xbc00769eee102610!8m2!3d-7.2699591!4d112.7188341!16s%2Fg%2F11n63xpl52!19sChIJwXqaHyb71y0RECYQ7p52ALw",
     "verified": true
   },
   {
@@ -6129,7 +7091,7 @@
     "lat": -7.2603778,
     "lng": 112.7510049,
     "alamat": "Jalan Kusuma Bangsa",
-    "kategori": "",
+    "kategori": "Cafe",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Oh+Gelato+Cafe/data=!4m7!3m6!1s0x2dd7f97b4a9375eb:0x8d4bf4d09eb6821e!8m2!3d-7.2603778!4d112.7510049!16s%2Fg%2F11c60f0lvn!19sChIJ63WTSnv51y0RHoK2ntD0S40",
@@ -6266,6 +7228,45 @@
     "verified": true
   },
   {
+    "id": "api/622354716",
+    "nama": "One Dollar Cafe",
+    "kecamatan": "Wonokromo",
+    "lat": -7.2485326,
+    "lng": 112.7704216,
+    "alamat": "Jalan Bung Tomo No. 6",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
+    "id": "api/1747120587",
+    "nama": "One Pose Cafe",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2731142,
+    "lng": 112.6859436,
+    "alamat": "Jl. Puncak Permai III No.23A",
+    "kategori": "Kafe",
+    "jam": "Tutup sementara",
+    "harga": "Rp 25–125 rb",
+    "gmaps": "https://www.google.com/maps/place/One+Pose+Cafe/data=!4m7!3m6!1s0x2dd7fc2131d63fcf:0xa47051e31350db4d!8m2!3d-7.2731142!4d112.6859436!16s%2Fg%2F11cnz8lrj2!19sChIJzz_WMSH81y0RTdtQE-NRcKQ",
+    "verified": true
+  },
+  {
+    "id": "api/1195286586",
+    "nama": "One Presso Denali Surabaya",
+    "kecamatan": "Krembangan",
+    "lat": -7.2412,
+    "lng": 112.737533,
+    "alamat": "Dekat Jalan Veteran, Krembangan, Surabaya",
+    "kategori": "Pemasok mesin kopi",
+    "jam": "Tutup pukul 17.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/One+Presso+Denali+Surabaya/data=!4m7!3m6!1s0x2dd7f93dc3bb0905:0x7eaad26b9dc60cb2!8m2!3d-7.2412!4d112.737533!16s%2Fg%2F11g7gk4crr!19sChIJBQm7wz351y0RsgzGnWvSqn4",
+    "verified": true
+  },
+  {
     "id": "api/1729573970",
     "nama": "Option Coffee",
     "kecamatan": "Sukomanunggal",
@@ -6305,6 +7306,32 @@
     "verified": true
   },
   {
+    "id": "api/2068796338",
+    "nama": "Otoclassic Cafe",
+    "kecamatan": "Gubeng",
+    "lat": -7.2843771,
+    "lng": 112.7349888,
+    "alamat": "Jalan Krukah Timur",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
+    "id": "api/1767849986",
+    "nama": "P.Degan Banyu Urip Surabaya",
+    "kecamatan": "Sawahan",
+    "lat": -7.2746991,
+    "lng": 112.726421,
+    "alamat": "Jl. Banyu Urip No.4",
+    "kategori": "",
+    "jam": "Buka 24 jam",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/P.Degan+Banyu+Urip+Surabaya/data=!4m7!3m6!1s0x2dd7fb0013b0b99f:0x3316d85a7c7e9f6f!8m2!3d-7.2746991!4d112.726421!16s%2Fg%2F11zcnw8h18!19sChIJn7mwEwD71y0Rb59-fFrYFjM",
+    "verified": true
+  },
+  {
     "id": "api/218759980",
     "nama": "P.e.W.e Coffee&Cafe",
     "kecamatan": "Wonokromo",
@@ -6328,6 +7355,19 @@
     "jam": "Tutup pukul 23.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Palm+Coffee/data=!4m7!3m6!1s0x2dd7ff94d9191bcb:0x9e1bff645e5a4721!8m2!3d-7.2653888!4d112.6980967!16s%2Fg%2F11j84xx0vm!19sChIJyxsZ2ZT_1y0RIUdaXmT_G54",
+    "verified": true
+  },
+  {
+    "id": "api/726898773",
+    "nama": "Pangsit Mie Ayam Jakarta AsemRowo",
+    "kecamatan": "Asemrowo",
+    "lat": -7.2518862,
+    "lng": 112.7137412,
+    "alamat": "Jl. Asem Raya No.19",
+    "kategori": "Mi",
+    "jam": "Tutup pukul 18.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Pangsit+Mie+Ayam+Jakarta+AsemRowo/data=!4m7!3m6!1s0x2dd7feb4c051e9f5:0x7e8371b2283c90c4!8m2!3d-7.2518862!4d112.7137412!16s%2Fg%2F11bc7mz78x!19sChIJ9elRwLT-1y0RxJA8KLJxg34",
     "verified": true
   },
   {
@@ -6903,6 +7943,45 @@
     "verified": true
   },
   {
+    "id": "api/1872673724",
+    "nama": "Resto Alami",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.3366332,
+    "lng": 112.7027511,
+    "alamat": "Dekat Jalan Kebraon II, Karang Pilang, Surabaya",
+    "kategori": "Hidangan Laut",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Resto+Alami/data=!4m7!3m6!1s0x2dd7fcba070050b9:0xfaebb2740a45b05!8m2!3d-7.3366332!4d112.7027511!16s%2Fg%2F1hc1nvjbv!19sChIJuVAAB7r81y0RBVukQCe7rg8",
+    "verified": true
+  },
+  {
+    "id": "api/599545531",
+    "nama": "Resto Joss Gandos",
+    "kecamatan": "Wonocolo",
+    "lat": -7.3252373,
+    "lng": 112.7373488,
+    "alamat": "Dekat Jalan Raya Jemursari, Wonocolo, Surabaya",
+    "kategori": "Indonesia",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Resto+Joss+Gandos/data=!4m7!3m6!1s0x2dd7fb597129038d:0x1ed010a8c48ea678!8m2!3d-7.3252373!4d112.7373488!16s%2Fg%2F11trccp3rm!19sChIJjQMpcVn71y0ReKaOxKgQ0B4",
+    "verified": true
+  },
+  {
+    "id": "api/220549254",
+    "nama": "Resto Park Cafe",
+    "kecamatan": "Mulyorejo",
+    "lat": -7.2724691,
+    "lng": 112.7509367,
+    "alamat": "Jalan Manyar Kertoarjo",
+    "kategori": "Food court",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/596142589",
     "nama": "RING Coffee & Eatery",
     "kecamatan": "Wiyung",
@@ -7098,6 +8177,19 @@
     "verified": true
   },
   {
+    "id": "api/829377142",
+    "nama": "Saddle Motorbike",
+    "kecamatan": "Wiyung",
+    "lat": -7.3116691,
+    "lng": 112.6883108,
+    "alamat": "Dekat Jalan Raya Wiyung, Wiyung, Surabaya",
+    "kategori": "Dealer Sepeda Motor",
+    "jam": "Tutup pukul 19.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Saddle+Motorbike/data=!4m7!3m6!1s0x2dd7fc56425a30fd:0xc17b25a60b6c82bc!8m2!3d-7.3116691!4d112.6883108!16s%2Fg%2F11d_dsl869!19sChIJ_TBaQlb81y0RvIJsC6Yle8E",
+    "verified": true
+  },
+  {
     "id": "api/1101578460",
     "nama": "SADJI (private slow bar)",
     "kecamatan": "Gayungan",
@@ -7137,16 +8229,42 @@
     "verified": true
   },
   {
+    "id": "api/857212466",
+    "nama": "Salt & Sugar Cafe and Bistro",
+    "kecamatan": "Wonocolo",
+    "lat": -7.3236547,
+    "lng": 112.741669,
+    "alamat": "Jalan Raya Jemursari No. 69",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/2097663072",
     "nama": "Sambang Cafe & Eatery",
     "kecamatan": "Genteng",
     "lat": -7.2613916,
     "lng": 112.7479164,
     "alamat": "Jalan Ketabang Kali",
-    "kategori": "",
+    "kategori": "Restaurant",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Sambang+Cafe+%26+Eatery/data=!4m7!3m6!1s0x2dd7f966f3ad93b1:0x36958792108907e9!8m2!3d-7.2613916!4d112.7479164!16s%2Fg%2F11tfk9h143!19sChIJsZOt82b51y0R6QeJEJKHlTY",
+    "verified": true
+  },
+  {
+    "id": "api/958735181",
+    "nama": "Sari Laut Kapasan cabang Wiyung",
+    "kecamatan": "Wiyung",
+    "lat": -7.3123595,
+    "lng": 112.6899705,
+    "alamat": "Dekat Jalan Raya Wiyung, Wiyung, Surabaya",
+    "kategori": "Hidangan Laut",
+    "jam": "Tutup pukul 01.00",
+    "harga": "Rp 25–125 rb",
+    "gmaps": "https://www.google.com/maps/place/Sari+Laut+Kapasan+cabang+Wiyung/data=!4m7!3m6!1s0x2dd7fd698a573567:0xc32288feca9e424d!8m2!3d-7.3123595!4d112.6899705!16s%2Fg%2F11h51hzz26!19sChIJZzVXimn91y0RTUKeyv6IIsM",
     "verified": true
   },
   {
@@ -7156,7 +8274,7 @@
     "lat": -7.2702897,
     "lng": 112.7986384,
     "alamat": "Jalan Bhaskara Sawah",
-    "kategori": "",
+    "kategori": "Cafe",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/SAS+Cafe+N+Resto/data=!4m7!3m6!1s0x2dd7fa1b34a93411:0x3eb563bd94c331eb!8m2!3d-7.2702897!4d112.7986384!16s%2Fg%2F11g_yml87!19sChIJETSpNBv61y0R6zHDlL1jtT4",
@@ -7332,6 +8450,19 @@
     "verified": true
   },
   {
+    "id": "api/1125375136",
+    "nama": "Sentra Wisata Kuliner Sukomanunggal",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2643434,
+    "lng": 112.6970826,
+    "alamat": "Dekat Jalan Sukomanunggal, Sukomanunggal, Surabaya",
+    "kategori": "Pujasera",
+    "jam": "Tutup pukul 00.00",
+    "harga": "Rp 1–25.000",
+    "gmaps": "https://www.google.com/maps/place/Sentra+Wisata+Kuliner+Sukomanunggal/data=!4m7!3m6!1s0x2dd7fea15484ffff:0x7807438fad97b056!8m2!3d-7.2643434!4d112.6970826!16s%2Fg%2F11bwm70gy4!19sChIJ__-EVKH-1y0RVrCXrY9DB3g",
+    "verified": true
+  },
+  {
     "id": "api/2033603634",
     "nama": "Sermo Cafe",
     "kecamatan": "Wonocolo",
@@ -7342,6 +8473,32 @@
     "jam": "Tutup pukul 22.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Sermo+Cafe/data=!4m7!3m6!1s0x2dd7fbc99ce53c95:0x7110d5b269d18cca!8m2!3d-7.3134725!4d112.7528226!16s%2Fg%2F11v6wyzkl_!19sChIJlTzlnMn71y0RyozRabLVEHE",
+    "verified": true
+  },
+  {
+    "id": "api/1174629325",
+    "nama": "Shae Cafe and Eatery",
+    "kecamatan": "Wonokromo",
+    "lat": -7.2781271,
+    "lng": 112.7466016,
+    "alamat": "Jalan Bawean No. 5",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
+    "id": "api/2112049546",
+    "nama": "SHAMROCK SURABAYA",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2824881,
+    "lng": 112.7070485,
+    "alamat": "Jl. Raya Kupang Indah No.5",
+    "kategori": "Bar",
+    "jam": "Tutup pukul 02.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/SHAMROCK+SURABAYA/data=!4m7!3m6!1s0x2dd7fdd5583217ab:0x62e39a26fff2ce6f!8m2!3d-7.2824881!4d112.7070485!16s%2Fg%2F11lclvhffw!19sChIJqxcyWNX91y0Rb87y_yaa42I",
     "verified": true
   },
   {
@@ -7429,10 +8586,23 @@
     "lat": -7.2666154,
     "lng": 112.7047002,
     "alamat": "Dekat Jalan Simo Pomahan, Sukomanunggal, Surabaya",
-    "kategori": "",
+    "kategori": "Tempat Biliar",
     "jam": "Tutup pukul 02.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/SOLID+pool%26cafe/data=!4m7!3m6!1s0x2dd7ff85347bd54f:0x8ed8d97a9c56eb1c!8m2!3d-7.2666154!4d112.7047002!16s%2Fg%2F11thks9knr!19sChIJT9V7NIX_1y0RHOtWnHrZ2I4",
+    "verified": true
+  },
+  {
+    "id": "api/1899993267",
+    "nama": "Son Ga Korean Family Restaurant Surabaya",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2851662,
+    "lng": 112.6971409,
+    "alamat": "Jl. Mayjen HR. Muhammad No.26 Kavling 382",
+    "kategori": "Korea",
+    "jam": "Tutup pukul 22.00",
+    "harga": "",
+    "gmaps": "https://www.google.com/maps/place/Son+Ga+Korean+Family+Restaurant+Surabaya/data=!4m7!3m6!1s0x2dd7fd7869e48f9f:0x74a2ff880de4ce8b!8m2!3d-7.2851662!4d112.6971409!16s%2Fg%2F11h0spqvgx!19sChIJn4_kaXj91y0Ri87kDYj_onQ",
     "verified": true
   },
   {
@@ -7572,7 +8742,7 @@
     "lat": -7.2772222,
     "lng": 112.7722222,
     "alamat": "Jalan Dharmahusada Indah Barat VI",
-    "kategori": "",
+    "kategori": "Sports centre",
     "jam": "",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Strike+Pool+%26+Cafe/data=!4m7!3m6!1s0x2dd7fa304e309459:0x9e6b8cbd2524b04f!8m2!3d-7.2772222!4d112.7722222!16s%2Fg%2F11b7hm0xbn!19sChIJWZQwTjD61y0RT7AkJb2Ma54",
@@ -7654,6 +8824,19 @@
     "jam": "Buka pukul 12.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/Sura+Coffee/data=!4m7!3m6!1s0x2dd7fb9befc437d5:0x84353bdff33699ae!8m2!3d-7.2895806!4d112.7579177!16s%2Fg%2F11j0_cnffp!19sChIJ1TfE75v71y0Rrpk28987NYQ",
+    "verified": true
+  },
+  {
+    "id": "api/322752287",
+    "nama": "Surabaya CAFÈ",
+    "kecamatan": "Tambaksari",
+    "lat": -7.2917408,
+    "lng": 112.7387278,
+    "alamat": "Jalan Gubeng Masjid No. 2",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
     "verified": true
   },
   {
@@ -7865,6 +9048,19 @@
     "verified": true
   },
   {
+    "id": "api/503831695",
+    "nama": "Teras Rumah Cafe",
+    "kecamatan": "Mulyorejo",
+    "lat": -7.2708439,
+    "lng": 112.7970239,
+    "alamat": "Jalan Wisma Permai I",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/1364141144",
     "nama": "Teras Ujung",
     "kecamatan": "Pabean Cantian",
@@ -7927,6 +9123,19 @@
     "jam": "Tutup pukul 00.00",
     "harga": "Rp 25–50 rb",
     "gmaps": "https://www.google.com/maps/place/The+Atjeh+Connection+SURABAYA/data=!4m7!3m6!1s0x2dd7f94ebd03047b:0xcb0b69fa99b42939!8m2!3d-7.2585699!4d112.727524!16s%2Fg%2F11gvzdcdc0!19sChIJewQDvU751y0ROSm0mfppC8s",
+    "verified": true
+  },
+  {
+    "id": "api/723310757",
+    "nama": "The Avenue Lounge Bar",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2920832,
+    "lng": 112.7154431,
+    "alamat": "Dekat Jalan Pakis Argosari II, Dukuh Pakis, Surabaya",
+    "kategori": "Bar lounge",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 75–225 rb",
+    "gmaps": "https://www.google.com/maps/place/The+Avenue+Lounge+Bar/data=!4m7!3m6!1s0x2dd7fb8a7903564f:0xc0a3c51fbd278b2c!8m2!3d-7.2920832!4d112.7154431!16s%2Fg%2F11bx4d8knz!19sChIJT1YDeYr71y0RLIsnvR_Fo8A",
     "verified": true
   },
   {
@@ -8580,6 +9789,19 @@
     "verified": true
   },
   {
+    "id": "api/2033679755",
+    "nama": "Town House",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.278079,
+    "lng": 112.6888534,
+    "alamat": "Jl. Raya Darmo Permai II No.11",
+    "kategori": "China",
+    "jam": "Tutup pukul 18.00",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Town+House/data=!4m7!3m6!1s0x2dd7fdedcae09353:0xc37c1bd3cd879778!8m2!3d-7.278079!4d112.6888534!16s%2Fg%2F11rx83l4fc!19sChIJU5Pgyu391y0ReJeHzdMbfMM",
+    "verified": true
+  },
+  {
     "id": "api/1572365182",
     "nama": "Tresor.Cafe",
     "kecamatan": "Dukuh Pakis",
@@ -8723,6 +9945,19 @@
     "verified": true
   },
   {
+    "id": "api/118918743",
+    "nama": "Viaduct By Gubeng",
+    "kecamatan": "Gubeng",
+    "lat": -7.2761371,
+    "lng": 112.7501509,
+    "alamat": "Dekat Jalan Nias, Gubeng, Surabaya",
+    "kategori": "Restoran",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Viaduct+By+Gubeng/data=!4m7!3m6!1s0x2dd7fbdc4e2819cb:0x6cb0d1c5c837c110!8m2!3d-7.2761371!4d112.7501509!16s%2Fg%2F11s1wq5yjw!19sChIJyxkoTtz71y0REME3yMXRsGw",
+    "verified": true
+  },
+  {
     "id": "api/1336997856",
     "nama": "Villos Coffee Surabaya",
     "kecamatan": "Tegalsari",
@@ -8785,6 +10020,19 @@
     "jam": "Tutup pukul 21.00",
     "harga": "Rp 1–25.000",
     "gmaps": "https://www.google.com/maps/place/VOC+%28Vereenigde+Opak+Coffee%29/data=!4m7!3m6!1s0x2dd7fb79d710e47d:0xc0c19be2189b009a!8m2!3d-7.2879258!4d112.7339952!16s%2Fg%2F11rttmwp46!19sChIJfeQQ13n71y0RmgCbGOKbwcA",
+    "verified": true
+  },
+  {
+    "id": "api/103836912",
+    "nama": "Vrisfood Surabaya",
+    "kecamatan": "Asemrowo",
+    "lat": -7.2503651,
+    "lng": 112.7137996,
+    "alamat": "Jl. Asemrowo V No.25B",
+    "kategori": "Hidangan Laut",
+    "jam": "",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Vrisfood+Surabaya/data=!4m7!3m6!1s0x2dd7ffcbee47ae75:0xa893658e7556e636!8m2!3d-7.2503651!4d112.7137996!16s%2Fg%2F11ymp54mkq!19sChIJda5H7sv_1y0RNuZWdY5lk6g",
     "verified": true
   },
   {
@@ -9360,6 +10608,19 @@
     "verified": true
   },
   {
+    "id": "api/1822382246",
+    "nama": "Warkop Pojok Krembangan",
+    "kecamatan": "Krembangan",
+    "lat": -7.3178518,
+    "lng": 112.7433582,
+    "alamat": "Jalan Krembangan Besar",
+    "kategori": "Cafe",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
+    "verified": true
+  },
+  {
     "id": "api/389721016",
     "nama": "WARKOP POSSEE",
     "kecamatan": "Karang Pilang",
@@ -9542,6 +10803,19 @@
     "verified": true
   },
   {
+    "id": "api/565744930",
+    "nama": "Waroeng Gandoel",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2697294,
+    "lng": 112.6969974,
+    "alamat": "Dekat Jalan Raya Satelit Selatan, Sukomanunggal, Surabaya",
+    "kategori": "Jawa Tengah",
+    "jam": "Tutup pukul 21.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Waroeng+Gandoel/data=!4m7!3m6!1s0x2dd7fdc95d67095f:0xa394fbc756a648b3!8m2!3d-7.2697294!4d112.6969974!16s%2Fg%2F11v10hk7_b!19sChIJXwlnXcn91y0Rs0imVsf7lKM",
+    "verified": true
+  },
+  {
     "id": "api/110150164",
     "nama": "Waroenk Coffe Inspiration",
     "kecamatan": "Karang Pilang",
@@ -9617,6 +10891,32 @@
     "jam": "Tutup pukul 18.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Warung+Bu+Mida+DPR+%28di+bawah+pohon+rindang%29/data=!4m7!3m6!1s0x2dd7ffd5547d7953:0x4c5d181692b138df!8m2!3d-7.2558536!4d112.7143602!16s%2Fg%2F11v9_b7l98!19sChIJU3l9VNX_1y0R3zixkhYYXUw",
+    "verified": true
+  },
+  {
+    "id": "api/295188559",
+    "nama": "Warung Cak No (Rujak Cingur TVRI)",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2888699,
+    "lng": 112.7136151,
+    "alamat": "Dekat Jalan Dukuh Pakis Gang V, Dukuh Pakis, Surabaya",
+    "kategori": "Jawa Timur",
+    "jam": "Tutup pukul 17.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Warung+Cak+No+%28Rujak+Cingur+TVRI%29/data=!4m7!3m6!1s0x2dd7fc0944ee5a6b:0x64beac62aea14beb!8m2!3d-7.2888699!4d112.7136151!16s%2Fg%2F11b90h44vz!19sChIJa1ruRAn81y0R60uhrmKsvmQ",
+    "verified": true
+  },
+  {
+    "id": "api/271768726",
+    "nama": "Warung Cak Wandi 2",
+    "kecamatan": "Karang Pilang",
+    "lat": -7.3397844,
+    "lng": 112.6972837,
+    "alamat": "Dekat Jalan Mastrip, Karang Pilang, Surabaya",
+    "kategori": "Soto Ayam",
+    "jam": "Tutup pukul 22.00",
+    "harga": "Rp 1–25.000",
+    "gmaps": "https://www.google.com/maps/place/Warung+Cak+Wandi+2/data=!4m7!3m6!1s0x2dd7fcb0ab6941d9:0x2e0bb8168bdf5215!8m2!3d-7.3397844!4d112.6972837!16s%2Fg%2F11b69bpz09!19sChIJ2UFpq7D81y0RFVLfixa4Cy4",
     "verified": true
   },
   {
@@ -9737,6 +11037,19 @@
     "verified": true
   },
   {
+    "id": "api/1325285451",
+    "nama": "Warung Leko HR Muhammad",
+    "kecamatan": "Dukuh Pakis",
+    "lat": -7.2826462,
+    "lng": 112.6862411,
+    "alamat": "Dekat Jalan HR. Muhammad, Dukuh Pakis, Surabaya",
+    "kategori": "Indonesia",
+    "jam": "Tutup pukul 21.30",
+    "harga": "Rp 50–75 rb",
+    "gmaps": "https://www.google.com/maps/place/Warung+Leko+HR+Muhammad/data=!4m7!3m6!1s0x2dd7fc1441643e83:0xac78fc0b241307a!8m2!3d-7.2826462!4d112.6862411!16s%2Fg%2F11b6dnpf8t!19sChIJgz5kQRT81y0RejBBssCPxwo",
+    "verified": true
+  },
+  {
     "id": "api/1579929418",
     "nama": "WARUNG MARKAS",
     "kecamatan": "Karang Pilang",
@@ -9747,6 +11060,19 @@
     "jam": "Buka 24 jam",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/WARUNG+MARKAS/data=!4m7!3m6!1s0x2dd7fca2c73ca219:0x749fd88307c1feb6!8m2!3d-7.3306153!4d112.7043608!16s%2Fg%2F11c72xfyqv!19sChIJGaI8x6L81y0Rtv7BB4PYn3Q",
+    "verified": true
+  },
+  {
+    "id": "api/639988783",
+    "nama": "Warung Nasi Bebek Tower Umik Sahar",
+    "kecamatan": "Asemrowo",
+    "lat": -7.2522686,
+    "lng": 112.7115343,
+    "alamat": "Jl. Asem Mulya No.52",
+    "kategori": "Nasi",
+    "jam": "Tutup pukul 17.00",
+    "harga": "Rp 25–50 rb",
+    "gmaps": "https://www.google.com/maps/place/Warung+Nasi+Bebek+Tower+Umik+Sahar/data=!4m7!3m6!1s0x2dd7feb467d5d815:0x8c6902543b7af977!8m2!3d-7.2522686!4d112.7115343!16s%2Fg%2F11clsvsyt7!19sChIJFdjVZ7T-1y0Rd_l6O1QCaYw",
     "verified": true
   },
   {
@@ -9854,6 +11180,19 @@
     "verified": true
   },
   {
+    "id": "api/1762608156",
+    "nama": "Wizzmie Sukomanunggal",
+    "kecamatan": "Sukomanunggal",
+    "lat": -7.2632375,
+    "lng": 112.6960901,
+    "alamat": "Jl. Sukomanunggal No.142",
+    "kategori": "Mi",
+    "jam": "Tutup pukul 23.00",
+    "harga": "Rp 1–25.000",
+    "gmaps": "https://www.google.com/maps/place/Wizzmie+Sukomanunggal/data=!4m7!3m6!1s0x2dd7ffda665183fd:0x56eefc03964f1ddd!8m2!3d-7.2632375!4d112.6960901!16s%2Fg%2F11shsx4l5h!19sChIJ_YNRZtr_1y0R3R1PlgP87lY",
+    "verified": true
+  },
+  {
     "id": "api/754224980",
     "nama": "Wuruph Coffee and Roastery",
     "kecamatan": "Sawahan",
@@ -9864,6 +11203,19 @@
     "jam": "Tutup pukul 21.00",
     "harga": "",
     "gmaps": "https://www.google.com/maps/place/Wuruph+Coffee+and+Roastery/data=!4m7!3m6!1s0x2dd7fb7419adaf91:0x6e7fb82349d76b5b!8m2!3d-7.2863285!4d112.7286259!16s%2Fg%2F11qr_gd1s5!19sChIJka-tGXT71y0RW2vXSSO4f24",
+    "verified": true
+  },
+  {
+    "id": "api/310628847",
+    "nama": "X Gate Cafe",
+    "kecamatan": "Tenggilis Mejoyo",
+    "lat": -7.264709,
+    "lng": 112.7919133,
+    "alamat": "Jalan Panjangjiwo Permai Selatan",
+    "kategori": "Amusement arcade",
+    "jam": "",
+    "harga": "",
+    "gmaps": "",
     "verified": true
   },
   {

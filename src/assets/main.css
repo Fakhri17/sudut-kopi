@@ -1,26 +1,20 @@
 :root {
-  color-scheme: light dark;
-
-  --latar: light-dark(#f8f1e7, #1b1310);
-  --permukaan: light-dark(#fffaf3, #281c17);
-  --garis: light-dark(#e6d8c5, #413028);
-  --teks: light-dark(#33201a, #f5eadd);
-  --teks-redup: light-dark(#74594b, #c0a996);
-  --kopi: light-dark(#4a2c1d, #d9b797);
-  --aksen: light-dark(#28714a, #84cfa0);
-  --di-atas-aksen: light-dark(#ffffff, #12291c);
-
-  /* Satu sudut lancip di kiri bawah adalah ciri visual "Sudut Kopi". */
-  --sudut: 20px 20px 20px 4px;
-  --sudut-kecil: 12px 12px 12px 3px;
-}
-
-:root[data-tema='terang'] {
   color-scheme: light;
-}
 
-:root[data-tema='gelap'] {
-  color-scheme: dark;
+  /* Hanya dua warna. Yang lain campuran keduanya. */
+  --kopi: #3b2417;
+  --susu: #f4eadb;
+
+  --latar: var(--susu);
+  --teks: var(--kopi);
+  --teks-redup: color-mix(in srgb, var(--teks) 78%, var(--latar));
+  --garis: color-mix(in srgb, var(--teks) 22%, var(--latar));
+  --garis-kontrol: color-mix(in srgb, var(--teks) 60%, var(--latar));
+
+  /* Satu sudut lancip di kiri bawah mengikuti bentuk logo. */
+  --sudut: 10px 10px 10px 2px;
+  --sudut-kartu: 24px 24px 24px 3px;
+  --tepi: max(20px, calc(50% - 540px));
 }
 
 *,
@@ -35,15 +29,13 @@ body {
   color: var(--teks);
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
 }
 
 h1,
 h2,
 h3 {
-  font-family: Fraunces, Georgia, serif;
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.2;
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
@@ -59,12 +51,13 @@ select {
   color: inherit;
 }
 
-button {
+button,
+select {
   cursor: pointer;
 }
 
 :focus-visible {
-  outline: 3px solid var(--aksen);
+  outline: 3px solid var(--teks);
   outline-offset: 2px;
 }
 
@@ -75,78 +68,19 @@ button {
   min-height: 44px;
   padding: 0 20px;
   border: 0;
-  border-radius: var(--sudut-kecil);
-  background: var(--aksen);
-  color: var(--di-atas-aksen);
+  border-radius: var(--sudut);
+  background: var(--teks);
+  color: var(--latar);
   font-weight: 700;
   text-decoration: none;
-  transition:
-    transform 0.2s,
-    filter 0.2s;
 }
 
 .tombol:hover {
-  filter: brightness(1.08);
-  transform: translateY(-2px);
+  background: var(--teks-redup);
 }
 
-.pembuka {
-  position: relative;
-  overflow: hidden;
-  padding: 56px 24px;
-  border-radius: 32px 32px 32px 6px;
-  background: light-dark(#4a2c1d, #35221a);
-  color: #f8f1e7;
-  animation: muncul 0.5s ease-out;
-}
-
-/* Noda cincin cangkir kopi. */
-.pembuka::after {
-  content: '';
-  position: absolute;
-  right: -70px;
-  bottom: -110px;
-  width: 280px;
-  aspect-ratio: 1;
-  border: 22px solid #d9b797;
-  border-radius: 50%;
-  opacity: 0.22;
-}
-
-.pembuka h1 {
-  max-width: 12ch;
-  font-size: clamp(2.5rem, 10vw, 5rem);
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  line-height: 1.02;
-}
-
-.pembuka p {
-  position: relative;
-  z-index: 1;
-  max-width: 38ch;
-  margin-top: 20px;
-  color: #e6d3bf;
-}
-
-@media (min-width: 720px) {
-  .pembuka {
-    padding: 88px 56px;
-  }
-
-  .pembuka::after {
-    right: -40px;
-    bottom: -140px;
-    width: 460px;
-    border-width: 36px;
-  }
-}
-
-@keyframes muncul {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
+.tombol:active {
+  transform: translateY(1px);
 }
 
 @media (prefers-reduced-motion: reduce) {

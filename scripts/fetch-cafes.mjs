@@ -12,6 +12,7 @@ const USER_AGENT = 'osm-cafe-fetcher/1.0'
 const MAKS_COBA_ULANG = 3
 const JARAK_DUPLIKAT_METER = 50
 const JARAK_JALAN_METER = 100
+const LUAR_KOTA = 'Luar Surabaya'
 
 async function ambil(label, minta) {
   for (let percobaan = 0; ; percobaan++) {
@@ -89,15 +90,14 @@ export function bersihkanAlamat(alamat, bukanAlamat) {
   return bukanAlamat.has(hasil) ? '' : hasil
 }
 
-const KATEGORI_KAFE = /^(kafe|kafetaria|kedai kopi|bar kopi|stan kopi|toko (kopi|roti)|restoran)/i
 const JAM_JELAS = /^(Buka 24 jam|(Buka|Tutup) pukul \d\d\.\d\d)$/
-const KATA_KOPI = /kopi|coffe|koffie|kafe|cafe|café|warkop|espresso/i
-const BUKAN_KAFE = /^(pemasok|grosir|dealer|toko (alat|pakaian)|komplek)/i
+const STATUS_TAMPIL = ['Operational', 'Temporarily closed']
 
 const KATA_UMUM = /^(cafe|kafe|coffee|kopi|warkop|kedai|warung|resto|eatery|the|and|surabaya)$/
 
 // Sebagian entri API tertaut ke tempat lain, sehingga koordinat dan statusnya ikut salah.
 export function tautanCocok(nama, url) {
+  if (!url.startsWith('https://www.google.com/maps/place/')) return false
   const kata = (teks) =>
     teks
       .normalize('NFKD')
@@ -115,29 +115,26 @@ export function tautanCocok(nama, url) {
 export function dariApi(items) {
   const bukanAlamat = new Set([...items.map((item) => item.category), 'Toko Makanan', 'Jalan'])
   return items
-    .filter(
-      (item) =>
-        item.verified &&
-        item.gmaps_status === 'Operational' &&
-        !BUKAN_KAFE.test(item.category) &&
-        KATA_KOPI.test(`${item.category} ${item.name}`) &&
-        item.gmaps_url.startsWith('https://www.google.com/maps/place/') &&
-        tautanCocok(item.name, item.gmaps_url),
-    )
-    .map((item) => ({
-      id: `api/${item.id}`,
-      nama: item.name.replace(/^\uFE0F/, '').trim(),
-      // Di sebagian entri API, alamatnya tertukar ke price_range.
-      alamat:
-        bersihkanAlamat(item.address, bukanAlamat) ||
-        (item.price_range.includes('Jl.') ? bersihkanAlamat(item.price_range, bukanAlamat) : ''),
-      kategori: KATEGORI_KAFE.test(item.category) ? item.category : '',
-      jam: JAM_JELAS.test(item.opening_hours) ? item.opening_hours : '',
-      harga: item.price_range.startsWith('Rp') ? item.price_range : '',
-      lat: item.latitude,
-      lng: item.longitude,
-      gmaps: item.gmaps_url,
-    }))
+    .filter((item) => item.verified && STATUS_TAMPIL.includes(item.gmaps_status))
+    .map((item) => {
+      const cocok = tautanCocok(item.name, item.gmaps_url)
+      const jam = JAM_JELAS.test(item.opening_hours) ? item.opening_hours : ''
+      return {
+        id: `api/${item.id}`,
+        nama: item.name.replace(/^\uFE0F/, '').trim(),
+        kecamatanAlamat: cocok ? '' : (item.address.match(/, ([^,]+), Surabaya, /)?.[1] ?? ''),
+        // Di sebagian entri API, alamatnya tertukar ke price_range.
+        alamat:
+          bersihkanAlamat(item.address, bukanAlamat) ||
+          (item.price_range.includes('Jl.') ? bersihkanAlamat(item.price_range, bukanAlamat) : ''),
+        kategori: item.category === 'Tidak ada ulasan' ? '' : item.category,
+        jam: cocok && item.gmaps_status === 'Temporarily closed' ? 'Tutup sementara' : jam,
+        harga: item.price_range.startsWith('Rp') ? item.price_range : '',
+        lat: item.latitude,
+        lng: item.longitude,
+        gmaps: cocok ? item.gmaps_url : '',
+      }
+    })
 }
 
 function jarakMeter(a, b) {
@@ -172,7 +169,8 @@ export function perkiraanAlamat(kafe, jalan, namaKota) {
       }
     }
   }
-  return [terdekat && `Dekat ${terdekat}`, kafe.kecamatan, namaKota].filter(Boolean).join(', ')
+  const kota = kafe.kecamatan !== LUAR_KOTA && namaKota
+  return [terdekat && `Dekat ${terdekat}`, kafe.kecamatan, kota].filter(Boolean).join(', ')
 }
 
 export function olahKafe(kandidat, batas, lama) {
@@ -181,17 +179,16 @@ export function olahKafe(kandidat, batas, lama) {
   const baru = []
   let luarKota = 0
 
-  for (const { id, nama, lat, lng, ...detail } of kandidat) {
+  for (const { id, nama, lat, lng, kecamatanAlamat, ...detail } of kandidat) {
     if (lamaById.has(id)) {
       dipertahankan.push(lamaById.get(id))
       continue
     }
-    const wilayah = batas.find((fitur) => booleanPointInPolygon([lng, lat], fitur))
-    if (!wilayah) {
-      luarKota++
-      continue
-    }
-    const kecamatan = wilayah.properties.name
+    const wilayah =
+      batas.find((fitur) => fitur.properties.name === kecamatanAlamat) ??
+      batas.find((fitur) => booleanPointInPolygon([lng, lat], fitur))
+    if (!wilayah) luarKota++
+    const kecamatan = wilayah?.properties.name ?? LUAR_KOTA
     baru.push({ id, nama, kecamatan, lat, lng, ...detail, verified: true })
   }
 
@@ -300,7 +297,9 @@ async function main() {
   await writeFile(file, JSON.stringify(kafe, null, 2) + '\n')
 
   tampilkanRingkasan(kota, [...new Set(batas.map((fitur) => fitur.properties.name))], kafe)
-  console.log(`Total ${kafe.length} kafe (dibuang: ${luarKota} luar kota, ${duplikat} duplikat).`)
+  console.log(
+    `Total ${kafe.length} kafe (baru di luar kota: ${luarKota}, duplikat dibuang: ${duplikat}).`,
+  )
   console.log(`${tanpaAlamat.length} alamat diperkirakan dari jalan terdekat.`)
   for (const item of hilang) {
     console.warn(`PERINGATAN: ${item.nama} (${item.id}) sudah tidak ada di sumber data, dihapus.`)

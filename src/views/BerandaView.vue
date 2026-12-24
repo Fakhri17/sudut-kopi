@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
+import GambarKafe from '@/components/GambarKafe.vue'
 import KartuKafe from '@/components/KartuKafe.vue'
 import { cities } from '@/data/cities'
 import type { Kafe } from '@/types'
@@ -61,10 +62,6 @@ const hasil = computed(() => {
 watch(area, () => (kecamatan.value = ''))
 watch(hasil, () => (batasTampil.value = PER_HALAMAN))
 
-function namaArea(kafe: Kafe) {
-  return kota.area?.find((item) => item.kecamatan.includes(kafe.kecamatan))?.nama
-}
-
 function resetFilter() {
   area.value = ''
   kecamatan.value = ''
@@ -75,16 +72,14 @@ function resetFilter() {
 <template>
   <div>
     <section class="pembuka">
-      <h1>Temukan sudut ngopi favoritmu.</h1>
-      <p>Daftar kafe dan kedai kopi di {{ kota.nama }}, lengkap dengan link Google Maps.</p>
+      <h1>Tempat ngopi di {{ kota.nama }}</h1>
+      <p>Cari namanya atau pilih kecamatan, lalu buka lokasinya di Google Maps.</p>
+      <div class="taburan" aria-hidden="true">
+        <GambarKafe v-for="n in 7" :key="n" jenis="biji" />
+      </div>
     </section>
 
-    <div v-if="status === 'memuat'" role="status">
-      <p class="info">Memuat daftar kafe...</p>
-      <div class="daftar" aria-hidden="true">
-        <div v-for="n in 6" :key="n" class="kerangka"></div>
-      </div>
-    </div>
+    <p v-if="status === 'memuat'" class="info" role="status">Memuat daftar kafe...</p>
 
     <div v-else-if="status === 'gagal'" class="kosong" role="alert">
       <h2>Daftar kafe gagal dimuat</h2>
@@ -111,29 +106,26 @@ function resetFilter() {
       </div>
 
       <div class="saringan">
-        <input
-          v-model="kataKunci"
-          type="search"
-          placeholder="Cari nama kafe"
-          aria-label="Cari nama kafe"
-        />
-        <select v-model="kecamatan" aria-label="Kecamatan">
-          <option value="">Semua kecamatan</option>
-          <option v-for="[nama, jumlah] in pilihanKecamatan" :key="nama" :value="nama">
-            {{ nama }} ({{ jumlah }})
-          </option>
-        </select>
+        <label>
+          Cari nama kafe
+          <input v-model="kataKunci" type="search" />
+        </label>
+        <label>
+          Kecamatan
+          <select v-model="kecamatan">
+            <option value="">Semua kecamatan</option>
+            <option v-for="[nama, jumlah] in pilihanKecamatan" :key="nama" :value="nama">
+              {{ nama }} ({{ jumlah }})
+            </option>
+          </select>
+        </label>
       </div>
 
       <p class="info" role="status">{{ hasil.length }} tempat ngopi</p>
 
       <ul v-if="hasil.length" class="daftar">
-        <li
-          v-for="(kafe, index) in hasil.slice(0, batasTampil)"
-          :key="kafe.id"
-          :style="{ animationDelay: `${(index % PER_HALAMAN) * 25}ms` }"
-        >
-          <KartuKafe :kafe="kafe" :nama-kota="kota.nama" :area="namaArea(kafe)" />
+        <li v-for="kafe in hasil.slice(0, batasTampil)" :key="kafe.id">
+          <KartuKafe :kafe="kafe" :nama-kota="kota.nama" />
         </li>
       </ul>
       <div v-else class="kosong">
@@ -152,115 +144,243 @@ function resetFilter() {
 </template>
 
 <style scoped>
+/* border-image melebarkan warna ke tepi layar tanpa scroll horizontal. */
+.pembuka {
+  --kartu: var(--kopi);
+  --tinta: var(--susu);
+
+  position: relative;
+  padding-block: 32px 40px;
+  border-image: linear-gradient(var(--kopi) 0 0) fill 0 / 0 / 0 100vw;
+  color: var(--susu);
+}
+
+.pembuka h1 {
+  max-width: calc(100% - 116px);
+  font-size: clamp(2.25rem, 7vw, 4rem);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.pembuka p {
+  margin-top: 12px;
+}
+
+.taburan {
+  position: absolute;
+  top: -8px;
+  right: 0;
+  width: 104px;
+  height: 130px;
+}
+
+.taburan svg {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  width: var(--besar);
+  rotate: var(--putar);
+}
+
+.taburan svg:nth-child(1) {
+  --x: 30%;
+  --y: 0%;
+  --besar: 62%;
+  --putar: 38deg;
+}
+
+.taburan svg:nth-child(2) {
+  --x: 0%;
+  --y: 48%;
+  --besar: 40%;
+  --putar: -52deg;
+}
+
+.taburan svg:nth-child(3) {
+  --x: 56%;
+  --y: 58%;
+  --besar: 46%;
+  --putar: 104deg;
+}
+
+.taburan svg:nth-child(n + 4) {
+  display: none;
+}
+
 .tab {
   display: flex;
-  gap: 8px;
-  margin: 24px -20px 0;
-  padding: 4px 20px;
-  overflow-x: auto;
-  scrollbar-width: none;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-top: 16px;
 }
 
 .tab button {
   flex: none;
   min-height: 44px;
-  padding: 0 16px;
-  border: 1.5px solid var(--garis);
-  border-radius: var(--sudut-kecil);
-  background: var(--permukaan);
-  font-weight: 700;
-  transition:
-    background-color 0.2s,
-    border-color 0.2s,
-    color 0.2s;
+  padding: 0;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  color: var(--teks-redup);
+  font-weight: 600;
 }
 
 .tab button:hover {
-  border-color: var(--aksen);
+  border-color: var(--garis);
+}
+
+.tab button:active {
+  border-color: var(--garis-kontrol);
 }
 
 .tab span {
-  margin-left: 4px;
+  margin-left: 2px;
+  font-size: 0.8rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
 
 .tab button[aria-pressed='true'] {
-  border-color: var(--aksen);
-  background: var(--aksen);
-  color: var(--di-atas-aksen);
+  border-color: var(--teks);
+  color: var(--teks);
+  font-weight: 800;
 }
 
 .saringan {
   display: grid;
-  gap: 10px;
-  margin-top: 16px;
+  gap: 12px 20px;
+  margin-top: 20px;
+}
+
+.saringan label {
+  min-width: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
 }
 
 .saringan input,
 .saringan select {
+  display: block;
   width: 100%;
-  min-width: 0;
   min-height: 48px;
-  padding: 0 16px;
-  border: 1.5px solid var(--garis);
-  border-radius: var(--sudut-kecil);
-  background: var(--permukaan);
+  margin-top: 6px;
+  padding: 0 14px;
+  border: 1px solid var(--garis-kontrol);
+  border-radius: var(--sudut);
+  background: var(--latar);
+  font-size: 1rem;
+  font-weight: 400;
 }
 
-.saringan input::placeholder {
-  color: var(--teks-redup);
-  opacity: 1;
+.saringan input:hover,
+.saringan select:hover {
+  border-color: var(--teks);
 }
 
 .info {
-  margin: 20px 0 12px;
+  margin: 28px 0 12px;
   color: var(--teks-redup);
   font-size: 0.9rem;
 }
 
 .daftar {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
   padding: 0;
   list-style: none;
 }
 
 .daftar li {
-  animation: muncul 0.4s ease-out backwards;
+  --kartu: var(--kopi);
+  --tinta: var(--susu);
+  --putar: -24deg;
 }
 
-.kerangka {
-  height: 168px;
-  border-radius: var(--sudut);
-  background: var(--garis);
-  animation: denyut 1.2s ease-in-out infinite alternate;
+.daftar li:nth-child(3n) {
+  --putar: 28deg;
 }
 
-@keyframes denyut {
-  to {
-    opacity: 0.45;
-  }
+.daftar li:nth-child(5n) {
+  --putar: 74deg;
 }
 
 .kosong {
   display: grid;
-  justify-items: center;
+  justify-items: start;
   gap: 12px;
-  padding-block: 56px;
-  text-align: center;
+  padding-block: 40px;
 }
 
 .lagi {
-  display: flex;
-  justify-content: center;
   margin-top: 28px;
 }
 
 @media (min-width: 640px) {
   .saringan {
     grid-template-columns: 2fr 1fr;
+  }
+}
+
+@media (min-width: 1120px) {
+  .pembuka h1 {
+    max-width: none;
+  }
+
+  .taburan {
+    top: -56px;
+    width: 300px;
+    height: 230px;
+  }
+
+  .taburan svg:nth-child(1) {
+    --x: 34%;
+    --y: 18%;
+    --besar: 40%;
+  }
+
+  .taburan svg:nth-child(2) {
+    --x: 4%;
+    --y: 46%;
+    --besar: 28%;
+  }
+
+  .taburan svg:nth-child(3) {
+    --x: 67%;
+    --y: 50%;
+    --besar: 32%;
+  }
+
+  .taburan svg:nth-child(n + 4) {
+    display: block;
+  }
+
+  .taburan svg:nth-child(4) {
+    --x: 38%;
+    --y: 68%;
+    --besar: 22%;
+    --putar: 12deg;
+  }
+
+  .taburan svg:nth-child(5) {
+    --x: 76%;
+    --y: 22%;
+    --besar: 20%;
+    --putar: -30deg;
+  }
+
+  .taburan svg:nth-child(6) {
+    --x: 12%;
+    --y: 14%;
+    --besar: 18%;
+    --putar: 80deg;
+  }
+
+  .taburan svg:nth-child(7) {
+    --x: -16%;
+    --y: 80%;
+    --besar: 16%;
+    --putar: 130deg;
   }
 }
 </style>
