@@ -79,6 +79,24 @@ test('mempertahankan editan manual walau duplikat barunya muncul lebih dulu', ()
   assert.deepEqual(hilang, [lama[1]])
 })
 
+test('mempertahankan tempat dari kontributor dan membuang duplikatnya dari sumber data', () => {
+  const lama = [
+    { id: 'usulan/kopi-baru', nama: 'Kopi Baru', lat: -7.5, lng: 112.5, verified: true },
+    { id: 'node/8', nama: 'Tutup', lat: -7.5, lng: 112.6, verified: true },
+  ]
+  const { kafe, hilang, duplikat } = olahKafe(
+    dariOverpass([node(1, 'kopi baru', 112.5), node(2, 'Lain', 112.5)]),
+    batas,
+    lama,
+  )
+  assert.deepEqual(
+    kafe.map(({ id }) => id),
+    ['usulan/kopi-baru', 'node/2'],
+  )
+  assert.deepEqual(hilang, [lama[1]])
+  assert.equal(duplikat, 1)
+})
+
 test('menyusun alamat dari addr:*', () => {
   assert.equal(
     susunAlamat({ 'addr:street': 'Jl. Pregolan', 'addr:housenumber': 'Nomor 2' }),

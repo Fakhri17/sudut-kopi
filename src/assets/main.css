@@ -46,7 +46,8 @@ a {
 
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
   color: inherit;
 }
@@ -81,6 +82,61 @@ select {
 
 .tombol:active {
   transform: translateY(1px);
+}
+
+.tombol:disabled {
+  background: var(--teks-redup);
+  cursor: not-allowed;
+}
+
+.tombol-teks {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.tombol-teks:hover {
+  text-decoration-thickness: 2px;
+}
+
+.tombol-teks:active {
+  transform: translateY(1px);
+}
+
+.isian {
+  display: block;
+  min-width: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.isian input,
+.isian select,
+.isian textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 6px;
+  padding: 0 14px;
+  border: 1px solid var(--garis-kontrol);
+  border-radius: var(--sudut);
+  background: var(--latar);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.isian textarea {
+  padding-block: 10px;
+  resize: vertical;
+}
+
+.isian :is(input, select, textarea):hover {
+  border-color: var(--teks);
 }
 
 @media (prefers-reduced-motion: reduce) {

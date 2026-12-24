@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <title>Cetakan form Sudut Kopi</title>
+  </head>
+  <body>
+    <!-- Netlify hanya mengenali form dari HTML statis. Nama kolomnya harus sama dengan src/components/FormUsulan.vue. -->
+    <form name="usulan" method="post" netlify netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="usulan">
+      <input name="bot-field">
+      <input name="jenis">
+      <input name="id">
+      <input name="diubah">
+      <input name="nama">
+      <input name="kategori">
+      <input name="alamat">
+      <input name="kecamatan">
+      <input name="gmaps">
+      <input name="tutup" type="checkbox" value="ya">
+      <textarea name="catatan"></textarea>
+      <input name="pengirim">
+    </form>
+  </body>
+</html>

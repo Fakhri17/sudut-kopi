@@ -24,7 +24,7 @@ npm run dev
 | `npm run build`                   | Type-check dan build produksi ke `dist` |
 | `npm run type-check`              | Cek tipe TypeScript                     |
 | `npm run lint`                    | Oxlint dan ESLint                       |
-| `npm test`                        | Tes logika pembersihan data             |
+| `npm test`                        | Tes pembersihan data dan form usulan    |
 | `npm run fetch-cafes -- surabaya` | Ambil data kafe terbaru                 |
 
 ## Memperbarui data
@@ -45,7 +45,7 @@ Data kafe berasal dari [Surabaya Cafe API](https://surabaya-cafe-api.vercel.app/
 Saat data diperbarui:
 
 - Kafe yang `id`-nya sudah ada di file lama tidak diubah, jadi editan manual aman. Akibatnya, perubahan nama, alamat, jam, atau harga di sumber data juga tidak ikut masuk. Untuk mengambil versi terbaru satu kafe, hapus entrinya lalu jalankan script lagi.
-- Kafe yang sudah tidak ada di sumber data dihapus dari file, dan namanya ditampilkan sebagai peringatan.
+- Kafe yang sudah tidak ada di sumber data dihapus dari file, dan namanya ditampilkan sebagai peringatan. Tempat dari kontributor (`id` berawalan `usulan/`) tetap dipertahankan.
 - Kalau API atau Overpass gagal setelah 3 kali coba ulang, script berhenti dan file lama tidak berubah. Server publik Overpass sering penuh, jadi coba lagi beberapa menit kemudian.
 
 Yang bisa diedit manual di file JSON:
@@ -54,9 +54,23 @@ Yang bisa diedit manual di file JSON:
 - `gmaps`: isi dengan link Google Maps yang tepat. Kalau kosong, tombol Gmaps mencari berdasarkan nama dan alamat.
 - `verified`: ubah ke `false` untuk menyembunyikan tempat yang tutup atau bukan kafe. Jangan hapus entrinya, karena akan muncul lagi saat data diperbarui.
 
+## Usulan dari pengunjung
+
+Pengunjung bisa menambah tempat atau mengusulkan perubahan lewat form di web. Usulan masuk ke menu **Forms** di Netlify dan tidak langsung tampil. Cek juga tab spam, karena usulan yang asli bisa ikut tersaring.
+
+Kalau usulannya benar, ubah `src/data/cafes/jawa-timur/surabaya.json`, jalankan `npm test`, lalu deploy ulang.
+
+- **Usulkan perubahan**: cari entrinya dengan `id` di usulan, lalu ubah kolom yang disebut di `diubah`. Kalau `tutup` berisi `ya` dan memang benar, ubah `verified` ke `false`.
+- **Tambah tempat**: salin bentuk entri lain, lalu isi `id` dengan awalan `usulan/`, misalnya `usulan/kopi-pojok`. Tanpa awalan itu, entrinya terhapus saat data diperbarui. Isi `lat` dan `lng` dari Google Maps (klik kanan di lokasinya), `verified` dengan `true`, serta `jam` dan `harga` dengan teks kosong.
+- Jangan salin isi `pengirim` ke file JSON, karena file itu bisa dibaca publik.
+
+Kolom form ada di `src/components/FormUsulan.vue` dan `public/__forms.html`. Nama kolom di keduanya harus sama, karena Netlify hanya membaca file yang kedua.
+
 ## Deploy
 
 Jalankan `npm run build`, lalu deploy folder `dist`. File `public/_redirects` sudah mengatur routing untuk Netlify.
+
+Supaya form usulan berfungsi, buka menu **Forms** di Netlify, pilih **Enable form detection**, lalu deploy ulang. Form tidak bisa mengirim di komputer lokal.
 
 ## Sumber data
 

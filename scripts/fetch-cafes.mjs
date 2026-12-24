@@ -13,6 +13,7 @@ const MAKS_COBA_ULANG = 3
 const JARAK_DUPLIKAT_METER = 50
 const JARAK_JALAN_METER = 100
 const LUAR_KOTA = 'Luar Surabaya'
+const AWALAN_USULAN = 'usulan/'
 
 async function ambil(label, minta) {
   for (let percobaan = 0; ; percobaan++) {
@@ -175,7 +176,8 @@ export function perkiraanAlamat(kafe, jalan, namaKota) {
 
 export function olahKafe(kandidat, batas, lama) {
   const lamaById = new Map(lama.map((kafe) => [kafe.id, kafe]))
-  const dipertahankan = []
+  // Tempat dari kontributor tidak ada di sumber data, jadi jangan dianggap hilang.
+  const dipertahankan = lama.filter((kafe) => kafe.id.startsWith(AWALAN_USULAN))
   const baru = []
   let luarKota = 0
 

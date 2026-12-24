@@ -6,6 +6,8 @@ import type { Kafe } from '@/types'
 
 const props = defineProps<{ kafe: Kafe; namaKota: string }>()
 
+defineEmits<{ usul: [] }>()
+
 const tautan = computed(() => {
   const { nama, alamat, kecamatan, gmaps } = props.kafe
   const lokasi = !alamat || alamat.startsWith('Dekat ') ? kecamatan : alamat
@@ -31,6 +33,14 @@ const tautan = computed(() => {
     >
       Buka di Gmaps
     </a>
+    <button
+      type="button"
+      class="tombol-teks usul"
+      :aria-label="`Usulkan perubahan: ${kafe.nama}`"
+      @click="$emit('usul')"
+    >
+      Usulkan perubahan
+    </button>
     <GambarKafe class="gambar" :jenis="jenisTempat(kafe.kategori)" />
   </article>
 </template>
@@ -83,7 +93,7 @@ h2 {
 
 /* Jarak ini menyisakan tempat untuk gambar di pojok, sepanjang apa pun alamatnya. */
 .alamat {
-  margin-bottom: 64px;
+  margin-bottom: 24px;
 }
 
 .maps {
@@ -98,7 +108,12 @@ h2 {
   text-underline-offset: 4px;
 }
 
-.maps:focus-visible {
+.usul {
+  margin-block: 4px -12px;
+}
+
+.maps:focus-visible,
+.usul:focus-visible {
   outline-color: var(--tinta);
 }
 

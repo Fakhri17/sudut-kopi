@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, ref, watch } from 'vue'
+import { computed, ref, useTemplateRef, watch } from 'vue'
+import FormUsulan from '@/components/FormUsulan.vue'
 import GambarKafe from '@/components/GambarKafe.vue'
 import KartuKafe from '@/components/KartuKafe.vue'
 import { cities } from '@/data/cities'
@@ -14,6 +15,7 @@ const area = ref('')
 const kecamatan = ref('')
 const kataKunci = ref('')
 const batasTampil = ref(PER_HALAMAN)
+const formUsulan = useTemplateRef('formUsulan')
 
 async function muat() {
   status.value = 'memuat'
@@ -106,11 +108,11 @@ function resetFilter() {
       </div>
 
       <div class="saringan">
-        <label>
+        <label class="isian">
           Cari nama kafe
           <input v-model="kataKunci" type="search" />
         </label>
-        <label>
+        <label class="isian">
           Kecamatan
           <select v-model="kecamatan">
             <option value="">Semua kecamatan</option>
@@ -125,7 +127,7 @@ function resetFilter() {
 
       <ul v-if="hasil.length" class="daftar">
         <li v-for="kafe in hasil.slice(0, batasTampil)" :key="kafe.id">
-          <KartuKafe :kafe="kafe" :nama-kota="kota.nama" />
+          <KartuKafe :kafe="kafe" :nama-kota="kota.nama" @usul="formUsulan?.buka(kafe)" />
         </li>
       </ul>
       <div v-else class="kosong">
@@ -139,6 +141,8 @@ function resetFilter() {
           Muat lebih banyak
         </button>
       </div>
+
+      <FormUsulan ref="formUsulan" :kota="kota" />
     </template>
   </div>
 </template>
@@ -250,31 +254,6 @@ function resetFilter() {
   display: grid;
   gap: 12px 20px;
   margin-top: 20px;
-}
-
-.saringan label {
-  min-width: 0;
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-
-.saringan input,
-.saringan select {
-  display: block;
-  width: 100%;
-  min-height: 48px;
-  margin-top: 6px;
-  padding: 0 14px;
-  border: 1px solid var(--garis-kontrol);
-  border-radius: var(--sudut);
-  background: var(--latar);
-  font-size: 1rem;
-  font-weight: 400;
-}
-
-.saringan input:hover,
-.saringan select:hover {
-  border-color: var(--teks);
 }
 
 .info {
